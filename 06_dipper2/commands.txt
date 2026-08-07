@@ -19,5 +19,6 @@ export PATH="$PATH:$(pwd)/fur/bin"
 ### Xci WHRI8527
 /data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes -f /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xci-WHRI8527 -q n -l /data/djs217/PROJECTS/49_Xcr/06_dipper2/xci-WHRI8527_list.txt
 
-
+### Subclade of Xcr
+/data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes -f /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr_test_clade_1 -q n -l /data/djs217/PROJECTS/49_Xcr/06_dipper2/xcr_test_clade_1_list.txt 
 

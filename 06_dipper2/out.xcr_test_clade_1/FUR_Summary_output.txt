@@ -1,5 +1,5 @@
 Step           Sequences  Length    Ns
   -------------  ---------  ------    --
-  Subtraction_1        764  462882     0
+  Subtraction_1        764  462878     0
   Intersection          81   24419  2604
   Subtraction_2         18    8113  3527
