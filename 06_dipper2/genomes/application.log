@@ -1,0 +1,10 @@
+2026-08-07 08:04:35,183 - ERROR - target_move_module_optimized.py - Make sure that there is only one assembly per accession. Please delete the other assemblies and only keep the highest quality one.
+2026-08-07 08:14:26,373 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 08:24:38,663 - WARNING - target_move_module_optimized.py - Internal* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-07 08:24:41,387 - WARNING - target_move_module_optimized.py - WHRI* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-07 08:24:42,754 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 08:55:39,090 - WARNING - target_move_module_optimized.py - Internal* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-07 08:55:41,940 - WARNING - target_move_module_optimized.py - WHRI* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-07 08:55:43,324 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 09:20:39,773 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 09:36:56,581 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
