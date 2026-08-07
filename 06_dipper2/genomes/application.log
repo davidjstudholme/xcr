@@ -8,3 +8,37 @@
 2026-08-07 08:55:43,324 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
 2026-08-07 09:20:39,773 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
 2026-08-07 09:36:56,581 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 10:47:06,012 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 10:47:06,483 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-07 10:59:13,416 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 10:59:14,407 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-07 10:59:35,208 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 10:59:35,674 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-07 12:01:48,089 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 12:01:48,644 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-07 12:10:50,940 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 12:10:51,423 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-07 12:39:11,610 - ERROR - target_move_module_optimized.py - Make sure that there is only one assembly per accession. Please delete the other assemblies and only keep the highest quality one.
+2026-08-07 12:40:37,207 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 12:40:37,544 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-07 12:46:58,816 - WARNING - target_move_module_optimized.py - GCF_020813315 3 ASM2081331v3* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-07 12:46:59,021 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-07 12:46:59,567 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 12:46:59,904 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-07 12:54:50,430 - WARNING - target_move_module_optimized.py - GCF_020813315 3 ASM2081331v3* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-07 12:54:50,630 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-07 12:54:51,177 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 12:54:51,516 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-07 13:08:46,584 - ERROR - target_move_module_optimized.py - Make sure that there is only one assembly per accession. Please delete the other assemblies and only keep the highest quality one.
+2026-08-07 13:13:25,184 - ERROR - target_move_module_optimized.py - Make sure that there is only one assembly per accession. Please delete the other assemblies and only keep the highest quality one.
+2026-08-07 13:19:10,769 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-07 13:19:11,310 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 13:19:11,648 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-07 13:34:07,249 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-07 13:34:07,770 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 13:34:08,110 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-07 13:46:13,209 - ERROR - target_move_module_optimized.py - Make sure that there is only one assembly per accession. Please delete the other assemblies and only keep the highest quality one.
+2026-08-07 13:46:25,134 - ERROR - target_move_module_optimized.py - Make sure that there is only one assembly per accession. Please delete the other assemblies and only keep the highest quality one.
+2026-08-07 13:46:48,420 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-07 13:46:48,963 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-07 13:46:49,299 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
