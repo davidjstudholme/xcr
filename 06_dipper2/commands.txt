@@ -1,9 +1,6 @@
 ### Set up the FUR path
 export PATH="$PATH:$(pwd)/fur/bin"
 
-  xci-WHRI10268_list.txt  xci-WHRI8527_list.txt 
-
-
 ### Xcr
 /data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes -f /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr -q n -l /data/djs217/PROJECTS/49_Xcr/06_dipper2/xcr_list.txt
 
@@ -11,7 +8,7 @@ export PATH="$PATH:$(pwd)/fur/bin"
 /data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes -f /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcc -q n -l /data/djs217/PROJECTS/49_Xcr/06_dipper2/xcc_list.txt
 
 ### Xcc qPCR
-/data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes -f /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcc-qPCR -q y -l /data/djs217/PROJECTS/49_Xcr/06_dipper2/xcc_list.txt
+/data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes -f /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcc-qPCR -q y -l /data/djs217/PROJECTS/49_Xcr/06_dipper2/xcc_list.txt -o xcc-qPCR
 
 ### Xci WHRI10268
 /data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes -f /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xci-WHRI10268 -q n -l /data/djs217/PROJECTS/49_Xcr/06_dipper2/xci-WHRI10268_list.txt

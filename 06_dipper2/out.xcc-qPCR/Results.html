@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Results</title>
+<style>
+    body { font-family: Arial, sans-serif; }
+    pre { background-color: #f4f4f4; padding: 10px; border-radius: 5px; }
+    .section { margin-bottom: 20px; }
+    .section_primer { margin-bottom: 20px;white-space: pre-wrap; }
+    .status_PASSED {
+        background-color:#8f8;
+    }
+    .status_FAILED {
+        background-color:#f88;
+    }
+
+</style>
+</head>
+<body>
+<h1>RESULTS FOR qPCR PRIMER 18 in xcc-qPCRPrimer_18.txt
+</h1>
+<div class="section_primer">
+    <h2>qPCR Primers</h2>
+    <p><strong>Forward Primer:</strong></br> >Forward Primer 18
+TTGGGGCGAGGATCAAAGAC</p>
+    <p><strong>Reverse Primer:</strong></br>  >Reverse Primer 18
+CGCTTGATCTCGCGTTTGAG</p>
+    <p><strong>Internal Probe:</strong></br>  >Internal Probe 18
+ACCTGCAGGTGCGCGATGCCA
+</p>
+    <h2>Amplicon Length</h2>
+    <p> 135</p>
+</div>
+<div class="section">
+    <h2>Sensitivity and Specificity Testing</h2>
+    <h3>Sensitivity:</h3>
+    <p>PASS OR FAIL:</p>
+    <pre class="status_PASSED"><b>PASSED</b></pre>
+    <p>Number of assemblies the in silico PCR was run for:</p>
+    <pre>495</pre>
+    <p>Number of mismatches the sensitivity test failed for (m3 is tolerated):</p>
+    <pre>m3</pre>
+    <h3>Specificity:</h3>
+    <p>PASS OR FAIL:</p>
+    <pre class="status_PASSED"><b>PASSED</b></pre>
+    <p>Number of assemblies the in silico PCR was run for:</p>
+    <pre>177</pre>
+    <p>Number of mismatches the in silico PCR generated amplicons for:</br> (<small>
+        Note that if the specificity test has "passed", this means amplicons of incorrect lengths</small>)</p>
+    <pre>m3, m4</pre>
+</div>
+<div class="section">
+    <h2>BLASTX Target Testing</h2>
+    <p>One or more files for *Target_18.txt_blastx_1e-5.txt are empty. Blastx did not return result</p>
+</div>
+<div class="section">
+    <h2>Files &amp; Folders</h2>
+    <p>Primers are found in:</p>
+    <pre>/data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcc-qPCR/FUR.P3.PRIMERS</pre>
+    <p>Target fastas and BLASTX results are found in:</p>
+    <pre>/data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcc-qPCR/FUR.P3.TARGETS</pre>
+    <p>If generated, bed files are found in:</p>
+    <pre>/data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcc-qPCR</pre>
+    <p>In silico PCR results are found in:</p>
+    <pre>/data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcc-qPCR/FUR.P3.PRIMERS/in_silico_tests</pre>
+</div>
+<div class="section">
+    <h2>Sensitivity and Specificity Testing in Detail</h2>
+    <h3>Sensitivity:</h3>
+    <pre>{'Number of files (in silico PCR result files for different number of primer mismatches) tested:': 4,
+ 'Number of files that failed:': 1,
+ 'Number of files that passed:': 3,
+ 'xcc-qPCRPrimer_18.txt_seqkit_amplicon_against_target_m0.txt': {'Did the test pass?': 'passed',
+                                                                 'Mismatches tested': 'm0',
+                                                                 'Number of assemblies with correct size amplicon': 495,
+                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                 'Number of assemblies, in silico PCR was performed on': 495},
+ 'xcc-qPCRPrimer_18.txt_seqkit_amplicon_against_target_m1.txt': {'Did the test pass?': 'passed',
+                                                                 'Mismatches tested': 'm1',
+                                                                 'Number of assemblies with correct size amplicon': 495,
+                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                 'Number of assemblies, in silico PCR was performed on': 495},
+ 'xcc-qPCRPrimer_18.txt_seqkit_amplicon_against_target_m2.txt': {'Did the test pass?': 'passed',
+                                                                 'Mismatches tested': 'm2',
+                                                                 'Number of assemblies with correct size amplicon': 495,
+                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                 'Number of assemblies, in silico PCR was performed on': 495},
+ 'xcc-qPCRPrimer_18.txt_seqkit_amplicon_against_target_m3.txt': {'Did the test pass?': 'failed',
+                                                                 'Mismatches tested': 'm3',
+                                                                 'Number of assemblies with correct size amplicon': 451,
+                                                                 'Number of assemblies with wrong size amplicon': 44,
+                                                                 'Number of assemblies, in silico PCR was performed on': 495}}</pre>
+    <h3>Specificity:</h3>
+    <pre>{'Number of files (in silico PCR result files for different number of primer mismatches) tested:': 2,
+ 'Number of files that failed:': 0,
+ 'Number of files that passed:': 2,
+ 'xcc-qPCRPrimer_18.txt_seqkit_amplicon_against_neighbour_m3.txt': {'Did the test pass?': 'passed',
+                                                                    'Mismatches tested': 'm3',
+                                                                    'Number of assemblies with correct size amplicon': 0,
+                                                                    'Number of assemblies, in silico PCR was performed on': 177},
+ 'xcc-qPCRPrimer_18.txt_seqkit_amplicon_against_neighbour_m4.txt': {'Did the test pass?': 'passed',
+                                                                    'Mismatches tested': 'm4',
+                                                                    'Number of assemblies with correct size amplicon': 0,
+                                                                    'Number of assemblies, in silico PCR was performed on': 177}}</pre>
+</div>
+<hr>
+</body>
+</html>
