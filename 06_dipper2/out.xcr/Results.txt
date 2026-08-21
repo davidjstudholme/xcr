@@ -1,0 +1,240 @@
+RESULTS FOR CONV. PCR PRIMER 876 in 21-08-2026_15h39min06s_Primer_876.txt
+>Forward Primer 876
+GCTCAACGTCAGCATCAACG>Reverse Primer 876
+AGCTGTTCTTGCACTCCTCG
+Amplicon length: 224
+Sensitivity and Specificity testing:
+Sensitivity:
+Pass or fail:	PASSED
+Number of assemblies the in silico PCR was run for:	 102
+Number of mismatches the sensitivity test failed for (m3 is tolerated):	m3
+Specificity:
+Pass or fail:	PASSED
+Number of assemblies the in silico PCR was run for:	 136
+Number of mismatches the in silico PCR generated amplicons for:	m4
+                   (Note that if the test has passed, this means the amplicons had an incorrect size)
+BLASTX Target Testing:
+The primer 876's target with the highest bitscore 276 & evalue 7.31e-85 has the accession MCC5083290.1 and codes for . 
+Further information on the accession: https://www.ncbi.nlm.nih.gov/protein/MCC5083290.1/ 
+Files&Folders:
+Primers are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS.
+Target fastas and blastx results are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.TARGETS.
+If generated, bed files are present in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr.
+In silico PCR results are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/in_silico_tests.
+Detailed Sensitivity results:
+{'21-08-2026_15h39min06s_Primer_876.txt_seqkit_amplicon_against_target_m0.txt': {'Did the test pass?': 'passed',
+                                                                                 'Mismatches tested': 'm0',
+                                                                                 'Number of assemblies with correct size amplicon': 102,
+                                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_876.txt_seqkit_amplicon_against_target_m1.txt': {'Did the test pass?': 'passed',
+                                                                                 'Mismatches tested': 'm1',
+                                                                                 'Number of assemblies with correct size amplicon': 102,
+                                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_876.txt_seqkit_amplicon_against_target_m2.txt': {'Did the test pass?': 'passed',
+                                                                                 'Mismatches tested': 'm2',
+                                                                                 'Number of assemblies with correct size amplicon': 102,
+                                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_876.txt_seqkit_amplicon_against_target_m3.txt': {'Did the test pass?': 'failed',
+                                                                                 'Mismatches tested': 'm3',
+                                                                                 'Number of assemblies with correct size amplicon': 96,
+                                                                                 'Number of assemblies with wrong size amplicon': 6,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ 'Number of files (in silico PCR result files for different number of primer mismatches) tested:': 4,
+ 'Number of files that failed:': 1,
+ 'Number of files that passed:': 3}
+Detailed Specificity results:
+{'21-08-2026_15h39min06s_Primer_876.txt_seqkit_amplicon_against_neighbour_m4.txt': {'Did the test pass?': 'passed',
+                                                                                    'Mismatches tested': 'm4',
+                                                                                    'Number of assemblies with correct size amplicon': 0,
+                                                                                    'Number of assemblies, in silico PCR was performed on': 136},
+ 'Number of files (in silico PCR result files for different number of primer mismatches) tested:': 1,
+ 'Number of files that failed:': 0,
+ 'Number of files that passed:': 1}
+
+################################################################################
+RESULTS FOR CONV. PCR PRIMER 187 in 21-08-2026_15h39min06s_Primer_187.txt
+>Forward Primer 187
+CGATGGATGTCACCCAGCAG>Reverse Primer 187
+TGGAAATAGCCCAGCACCAG
+Amplicon length: 250
+Sensitivity and Specificity testing:
+Sensitivity:
+Pass or fail:	PASSED
+Number of assemblies the in silico PCR was run for:	 102
+Number of mismatches the sensitivity test failed for (m3 is tolerated):	m3
+Specificity:
+Pass or fail:	PASSED
+Number of assemblies the in silico PCR was run for:	 136
+Number of mismatches the in silico PCR generated amplicons for:	m3, m4
+                   (Note that if the test has passed, this means the amplicons had an incorrect size)
+BLASTX Target Testing:
+The primer 187's target with the highest bitscore 223 & evalue 2.33e-65 has the accession WP_323558927.1 and codes for UDP-forming cellulose synthase catalytic subunit [Xanthomonas campestris]. 
+Further information on the accession: https://www.ncbi.nlm.nih.gov/protein/WP_323558927.1/ 
+Files&Folders:
+Primers are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS.
+Target fastas and blastx results are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.TARGETS.
+If generated, bed files are present in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr.
+In silico PCR results are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/in_silico_tests.
+Detailed Sensitivity results:
+{'21-08-2026_15h39min06s_Primer_187.txt_seqkit_amplicon_against_target_m0.txt': {'Did the test pass?': 'passed',
+                                                                                 'Mismatches tested': 'm0',
+                                                                                 'Number of assemblies with correct size amplicon': 102,
+                                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_187.txt_seqkit_amplicon_against_target_m1.txt': {'Did the test pass?': 'passed',
+                                                                                 'Mismatches tested': 'm1',
+                                                                                 'Number of assemblies with correct size amplicon': 102,
+                                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_187.txt_seqkit_amplicon_against_target_m2.txt': {'Did the test pass?': 'passed',
+                                                                                 'Mismatches tested': 'm2',
+                                                                                 'Number of assemblies with correct size amplicon': 102,
+                                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_187.txt_seqkit_amplicon_against_target_m3.txt': {'Did the test pass?': 'failed',
+                                                                                 'Mismatches tested': 'm3',
+                                                                                 'Number of assemblies with correct size amplicon': 88,
+                                                                                 'Number of assemblies with wrong size amplicon': 21,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ 'Number of files (in silico PCR result files for different number of primer mismatches) tested:': 4,
+ 'Number of files that failed:': 1,
+ 'Number of files that passed:': 3}
+Detailed Specificity results:
+{'21-08-2026_15h39min06s_Primer_187.txt_seqkit_amplicon_against_neighbour_m3.txt': {'Did the test pass?': 'passed',
+                                                                                    'Mismatches tested': 'm3',
+                                                                                    'Number of assemblies with correct size amplicon': 0,
+                                                                                    'Number of assemblies, in silico PCR was performed on': 136},
+ '21-08-2026_15h39min06s_Primer_187.txt_seqkit_amplicon_against_neighbour_m4.txt': {'Did the test pass?': 'passed',
+                                                                                    'Mismatches tested': 'm4',
+                                                                                    'Number of assemblies with correct size amplicon': 0,
+                                                                                    'Number of assemblies, in silico PCR was performed on': 136},
+ 'Number of files (in silico PCR result files for different number of primer mismatches) tested:': 2,
+ 'Number of files that failed:': 0,
+ 'Number of files that passed:': 2}
+
+################################################################################
+RESULTS FOR CONV. PCR PRIMER 589 in 21-08-2026_15h39min06s_Primer_589.txt
+>Forward Primer 589
+GCCTGGACGCTCTACAACAT>Reverse Primer 589
+CCACGTTCACGACTCCAGAT
+Amplicon length: 537
+Sensitivity and Specificity testing:
+Sensitivity:
+Pass or fail:	PASSED
+Number of assemblies the in silico PCR was run for:	 102
+Number of mismatches the sensitivity test failed for (m3 is tolerated):	
+Specificity:
+Pass or fail:	PASSED
+Number of assemblies the in silico PCR was run for:	 136
+Number of mismatches the in silico PCR generated amplicons for:	m3, m4
+                   (Note that if the test has passed, this means the amplicons had an incorrect size)
+BLASTX Target Testing:
+The primer 589's target with the highest bitscore 332 & evalue 5.03e-106 has the accession WP_323548353.1 and codes for UDP-forming cellulose synthase catalytic subunit [Xanthomonas campestris]. 
+Further information on the accession: https://www.ncbi.nlm.nih.gov/protein/WP_323548353.1/ 
+Files&Folders:
+Primers are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS.
+Target fastas and blastx results are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.TARGETS.
+If generated, bed files are present in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr.
+In silico PCR results are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/in_silico_tests.
+Detailed Sensitivity results:
+{'21-08-2026_15h39min06s_Primer_589.txt_seqkit_amplicon_against_target_m0.txt': {'Did the test pass?': 'passed',
+                                                                                 'Mismatches tested': 'm0',
+                                                                                 'Number of assemblies with correct size amplicon': 102,
+                                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_589.txt_seqkit_amplicon_against_target_m1.txt': {'Did the test pass?': 'passed',
+                                                                                 'Mismatches tested': 'm1',
+                                                                                 'Number of assemblies with correct size amplicon': 102,
+                                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_589.txt_seqkit_amplicon_against_target_m2.txt': {'Did the test pass?': 'passed',
+                                                                                 'Mismatches tested': 'm2',
+                                                                                 'Number of assemblies with correct size amplicon': 102,
+                                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_589.txt_seqkit_amplicon_against_target_m3.txt': {'Did the test pass?': 'passed',
+                                                                                 'Mismatches tested': 'm3',
+                                                                                 'Number of assemblies with correct size amplicon': 102,
+                                                                                 'Number of assemblies with wrong size amplicon': 0,
+                                                                                 'Number of assemblies, in silico PCR was performed on': 102},
+ 'Number of files (in silico PCR result files for different number of primer mismatches) tested:': 4,
+ 'Number of files that failed:': 0,
+ 'Number of files that passed:': 4}
+Detailed Specificity results:
+{'21-08-2026_15h39min06s_Primer_589.txt_seqkit_amplicon_against_neighbour_m3.txt': {'Did the test pass?': 'passed',
+                                                                                    'Mismatches tested': 'm3',
+                                                                                    'Number of assemblies with correct size amplicon': 0,
+                                                                                    'Number of assemblies, in silico PCR was performed on': 136},
+ '21-08-2026_15h39min06s_Primer_589.txt_seqkit_amplicon_against_neighbour_m4.txt': {'Did the test pass?': 'passed',
+                                                                                    'Mismatches tested': 'm4',
+                                                                                    'Number of assemblies with correct size amplicon': 0,
+                                                                                    'Number of assemblies, in silico PCR was performed on': 136},
+ 'Number of files (in silico PCR result files for different number of primer mismatches) tested:': 2,
+ 'Number of files that failed:': 0,
+ 'Number of files that passed:': 2}
+
+################################################################################
+RESULTS FOR CONV. PCR PRIMER 1932 in 21-08-2026_15h39min06s_Primer_1932.txt
+>Forward Primer 1932
+AGGAGCAGAACATCATCGGC>Reverse Primer 1932
+GTACTGCATGGCGGTCAGAT
+Amplicon length: 356
+Sensitivity and Specificity testing:
+Sensitivity:
+Pass or fail:	PASSED
+Number of assemblies the in silico PCR was run for:	 102
+Number of mismatches the sensitivity test failed for (m3 is tolerated):	m3
+Specificity:
+Pass or fail:	PASSED
+Number of assemblies the in silico PCR was run for:	 136
+Number of mismatches the in silico PCR generated amplicons for:	m4, m3
+                   (Note that if the test has passed, this means the amplicons had an incorrect size)
+BLASTX Target Testing:
+The primer 1932's target with the highest bitscore 191 & evalue 1.53e-52 has the accession WP_386351121.1 and codes for cellulose synthase subunit BcsC-related outer membrane protein [Xanthomonas campestris]. 
+Further information on the accession: https://www.ncbi.nlm.nih.gov/protein/WP_386351121.1/ 
+Files&Folders:
+Primers are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS.
+Target fastas and blastx results are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.TARGETS.
+If generated, bed files are present in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr.
+In silico PCR results are found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/in_silico_tests.
+Detailed Sensitivity results:
+{'21-08-2026_15h39min06s_Primer_1932.txt_seqkit_amplicon_against_target_m0.txt': {'Did the test pass?': 'passed',
+                                                                                  'Mismatches tested': 'm0',
+                                                                                  'Number of assemblies with correct size amplicon': 102,
+                                                                                  'Number of assemblies with wrong size amplicon': 0,
+                                                                                  'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_1932.txt_seqkit_amplicon_against_target_m1.txt': {'Did the test pass?': 'passed',
+                                                                                  'Mismatches tested': 'm1',
+                                                                                  'Number of assemblies with correct size amplicon': 102,
+                                                                                  'Number of assemblies with wrong size amplicon': 0,
+                                                                                  'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_1932.txt_seqkit_amplicon_against_target_m2.txt': {'Did the test pass?': 'passed',
+                                                                                  'Mismatches tested': 'm2',
+                                                                                  'Number of assemblies with correct size amplicon': 102,
+                                                                                  'Number of assemblies with wrong size amplicon': 0,
+                                                                                  'Number of assemblies, in silico PCR was performed on': 102},
+ '21-08-2026_15h39min06s_Primer_1932.txt_seqkit_amplicon_against_target_m3.txt': {'Did the test pass?': 'failed',
+                                                                                  'Mismatches tested': 'm3',
+                                                                                  'Number of assemblies with correct size amplicon': 82,
+                                                                                  'Number of assemblies with wrong size amplicon': 22,
+                                                                                  'Number of assemblies, in silico PCR was performed on': 102},
+ 'Number of files (in silico PCR result files for different number of primer mismatches) tested:': 4,
+ 'Number of files that failed:': 1,
+ 'Number of files that passed:': 3}
+Detailed Specificity results:
+{'21-08-2026_15h39min06s_Primer_1932.txt_seqkit_amplicon_against_neighbour_m3.txt': {'Did the test pass?': 'passed',
+                                                                                     'Mismatches tested': 'm3',
+                                                                                     'Number of assemblies with correct size amplicon': 0,
+                                                                                     'Number of assemblies, in silico PCR was performed on': 136},
+ '21-08-2026_15h39min06s_Primer_1932.txt_seqkit_amplicon_against_neighbour_m4.txt': {'Did the test pass?': 'passed',
+                                                                                     'Mismatches tested': 'm4',
+                                                                                     'Number of assemblies with correct size amplicon': 0,
+                                                                                     'Number of assemblies, in silico PCR was performed on': 136},
+ 'Number of files (in silico PCR result files for different number of primer mismatches) tested:': 2,
+ 'Number of files that failed:': 0,
+ 'Number of files that passed:': 2}
+
+################################################################################

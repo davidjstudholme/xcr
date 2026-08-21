@@ -1,14 +1,865 @@
-2026-08-07 08:04:35,273 - INFO - FUR_module_optimized.py - The parameters are:
+2026-08-21 15:37:35,014 - INFO - FUR_module_optimized.py - The parameters are:
  for the FUR parameter  
- for the outfile prefix: 07-08-2026_08h04min35s_
-2026-08-07 08:04:35,274 - ERROR - FUR_module_optimized.py - The folder /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.neighbour is empty
-2026-08-07 08:14:28,385 - INFO - FUR_module_optimized.py - The parameters are:
- for the FUR parameter  
- for the outfile prefix: 07-08-2026_08h14min28s_
-2026-08-07 08:14:28,386 - INFO - FUR_module_optimized.py - Making FUR DB.
-2026-08-07 08:19:57,016 - INFO - FUR_module_optimized.py - Running FUR.
-2026-08-07 08:20:00,205 - ERROR - FUR_module_optimized.py - Fur could not find unique regions or did not run successfully. /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/07-08-2026_08h14min28s__FUR.db.out.txt is empty or does not exist.
-2026-08-07 08:20:00,435 - INFO - Primer3_module_optimized.py - Starting the Primer3 module...
-2026-08-07 08:20:00,436 - INFO - Primer3_module_optimized.py - Convert the FUR output to Primer3 compatible output using fur2primer3 functions...
-2026-08-07 08:20:00,436 - ERROR - Primer3_module_optimized.py - /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/07-08-2026_08h14min28s__FUR.db.out.primers.txt is empty.
-2026-08-07 08:20:00,672 - ERROR - Primer_Testing_module_optimized.py - The folder /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS does not exist
+ for the outfile prefix: 21-08-2026_15h37min35s_
+2026-08-21 15:37:35,015 - INFO - FUR_module_optimized.py - Making FUR DB.
+2026-08-21 15:39:03,777 - INFO - FUR_module_optimized.py - Running FUR.
+2026-08-21 15:39:06,796 - INFO - FUR_module_optimized.py - The directory /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.db has been deleted.
+2026-08-21 15:39:06,796 - INFO - FUR_module_optimized.py - FUR_module.py ran to completion: exit status 0
+2026-08-21 15:39:06,983 - INFO - Primer3_module_optimized.py - Starting the Primer3 module...
+2026-08-21 15:39:06,983 - INFO - Primer3_module_optimized.py - Convert the FUR output to Primer3 compatible output using fur2primer3 functions...
+2026-08-21 15:39:06,984 - INFO - Primer3_module_optimized.py - Running primer3_core.
+2026-08-21 15:39:07,183 - INFO - Primer3_module_optimized.py - The top 4 lowest primer penalties are:
+2026-08-21 15:39:07,183 - INFO - Primer3_module_optimized.py - PRIMER_PAIR_0_PENALTY	0.352044
+2026-08-21 15:39:07,183 - INFO - Primer3_module_optimized.py - PRIMER_PAIR_0_PENALTY	0.358135
+2026-08-21 15:39:07,183 - INFO - Primer3_module_optimized.py - PRIMER_PAIR_0_PENALTY	0.499487
+2026-08-21 15:39:07,183 - INFO - Primer3_module_optimized.py - PRIMER_PAIR_0_PENALTY	0.846997
+2026-08-21 15:39:07,184 - INFO - Primer3_module_optimized.py - Retrieving primers and targets for the lowest penalties...
+2026-08-21 15:39:07,186 - INFO - Primer3_module_optimized.py - The resulting targets and primers are:
+2026-08-21 15:39:07,186 - INFO - Primer3_module_optimized.py - Target_589: SEQUENCE_TEMPLATE=CGGCGTGCTGCGGCTGATCTATGTGGGCGGNACCGGCGAGCAGCAGACCATCTGGTTCAACCTNGCCTGGACGCTCTACAACATGGTGCTGCTNGGCGCGACNATNGCNACNGCCAGCGAGACGCGGCAGGTGCGCAGCGCGCATCGNGTGCCGNTGGATATNCCGGTGAATCTGTANCTGCCNGACGGCAGCGCGCTGGNCTGCCGNTCGGTGAATTTTTCCACCGGCGGCATGGCNATCAAGCTGGCGCAGCCGCAGCCGATNGANCCNGGNNTGGNGGTGCAGGTGGGCCTGAGCCATCGCGGCCTNGANCAGACNNTGCCNGCNGTGGTGCGGCAGGACCGCGANGGCCAGGTCAGCATCCAGTTCANGCAGATGTCGATGGAGCANGANCGNTGGCTGGTGGCNTCNACCTTCGCGCGTGCCGACATCTGGCTNTCGCAATGGGGNCNGCACGACCGTGATTCGTTNTGGCGCTCNATGGGNCAGGTGCTGGCCGCCAGNGCGCGNGGNTTNGGGCGCCTGGGCGGTCATATCGTGGACAGCGCNCGGCAGGGNTTTCGCCCNTCGCGCCCGNTGGATCTGGAGTCGTGAACGTGGCGCGTGGTGTTTCCCNTTCCTTTGCANAGAANCGGCTGATGCGAATTTCTCCGGCNATGTTGACCTGTGCG
+2026-08-21 15:39:07,187 - INFO - Primer3_module_optimized.py - Primer_589: ['PRIMER_LEFT_0_SEQUENCE=GCCTGGACGCTCTACAACAT', 'PRIMER_RIGHT_0_SEQUENCE=CCACGTTCACGACTCCAGAT', 'PRIMER_INTERNAL_0_SEQUENCE=NA']
+2026-08-21 15:39:07,187 - INFO - Primer3_module_optimized.py - Data_primer_589: ['PRIMER_LEFT_0=64,20', 'PRIMER_RIGHT_0=600,20', 'PRIMER_LEFT_0_TM=60.108', 'PRIMER_RIGHT_0_TM=59.756', 'PRIMER_LEFT_0_GC_PERCENT=55.000', 'PRIMER_RIGHT_0_GC_PERCENT=55.000', 'PRIMER_LEFT_0_SELF_ANY_TH=0.00', 'PRIMER_RIGHT_0_SELF_ANY_TH=6.30', 'PRIMER_LEFT_0_SELF_END_TH=0.00', 'PRIMER_RIGHT_0_SELF_END_TH=0.00', 'PRIMER_LEFT_0_HAIRPIN_TH=0.00', 'PRIMER_RIGHT_0_HAIRPIN_TH=43.02', 'PRIMER_LEFT_0_END_STABILITY=2.7100', 'PRIMER_RIGHT_0_END_STABILITY=2.9000', 'PRIMER_PAIR_0_COMPL_ANY_TH=2.23', 'PRIMER_PAIR_0_COMPL_END_TH=0.00', 'PRIMER_PAIR_0_PRODUCT_SIZE=537']
+2026-08-21 15:39:07,187 - INFO - Primer3_module_optimized.py - Target_1932: SEQUENCE_TEMPLATE=GGNGCNCGNCGCCTGAGTCAGGANGACACNGGCGTNGGCGTNGGNGTGCGTTANCGCAACGGCGGTTTNAGNGCNGANGTNGGCAGNACGCCGATNGGNNTTCAGGAGCAGAACATCATCGGCGGNGTNGGNTACCGCGGCGANATCGGCGACACCGTCAACTGGTCGGCCGANGCCTCGCGGCGTGCGGTCACNGACAGCGTGTTGTCCTTCGCCGGTGCGCAGGANGGNCGNNGCGGGCGCGAATGGGGCGGGGTGACNAGCAATGGNGTGTNGGTNTCGGCCACCGCCGACAACGGCCTGCTNGGNGGNTANGCCAATNTGGCCGCGCACCGGTTGGTGGGCAANAACGTGGCCGANAACGACCANCGCCANGTCGACCTGGGCTTCTACGTGCATGCGCTGGAAANNCNNAACCAATCGCTCACNGCCGGCGTCAATCTGACCGCCATGCAGTACGANAAGAACCTCAGCGGTTTCACCTA
+2026-08-21 15:39:07,188 - INFO - Primer3_module_optimized.py - Primer_1932: ['PRIMER_LEFT_0_SEQUENCE=AGGAGCAGAACATCATCGGC', 'PRIMER_RIGHT_0_SEQUENCE=GTACTGCATGGCGGTCAGAT', 'PRIMER_INTERNAL_0_SEQUENCE=NA']
+2026-08-21 15:39:07,188 - INFO - Primer3_module_optimized.py - Data_primer_1932: ['PRIMER_LEFT_0=103,20', 'PRIMER_RIGHT_0=458,20', 'PRIMER_LEFT_0_TM=60.179', 'PRIMER_RIGHT_0_TM=60.179', 'PRIMER_LEFT_0_GC_PERCENT=55.000', 'PRIMER_RIGHT_0_GC_PERCENT=55.000', 'PRIMER_LEFT_0_SELF_ANY_TH=0.00', 'PRIMER_RIGHT_0_SELF_ANY_TH=5.87', 'PRIMER_LEFT_0_SELF_END_TH=0.00', 'PRIMER_RIGHT_0_SELF_END_TH=0.00', 'PRIMER_LEFT_0_HAIRPIN_TH=40.28', 'PRIMER_RIGHT_0_HAIRPIN_TH=45.94', 'PRIMER_LEFT_0_END_STABILITY=5.5400', 'PRIMER_RIGHT_0_END_STABILITY=2.9000', 'PRIMER_PAIR_0_COMPL_ANY_TH=2.16', 'PRIMER_PAIR_0_COMPL_END_TH=0.00', 'PRIMER_PAIR_0_PRODUCT_SIZE=356']
+2026-08-21 15:39:07,188 - INFO - Primer3_module_optimized.py - Target_876: SEQUENCE_TEMPLATE=CTNGTCANCCAGCCGAGCGCNCTCAANGTCACCGGCTATCACCCNGACCTGATCCGGGTCGGCCTGCANCTGCCGCCGGACCTGTTCGTGTGGGAGCGCGACGGNATTCCGATNGANTTGAANTACCGNTACACGGTGNCGGACNTCGACAACAAGTCCGCGCTCAACGTCAGCATCAACGANTCGTTCGTCACNACGTTGCCNCTGACCGGCCTGCCNTATGCCGANTCCACCCCGATNCGGTGGTGGAACAGCCTGGGCACGCGCGGCGCGATGCCGGTNAACCAGCNNNTGACNNTGCCGGTGGGCGCGTTNTCNGCCAATAGNCANCTGCGTTTCCACTTCTTNTTCGATCGCCCNCAAGGCGAGGAGTGCAAGAACAGCTTCCNGGACGTGTCCGGCGNCATCGATGCNGATTCCACNATCGATCTGAGCGGNTTNCANCACTACATGGCNATGCCNAACCTGGCNGCG
+2026-08-21 15:39:07,189 - INFO - Primer3_module_optimized.py - Primer_876: ['PRIMER_LEFT_0_SEQUENCE=GCTCAACGTCAGCATCAACG', 'PRIMER_RIGHT_0_SEQUENCE=AGCTGTTCTTGCACTCCTCG', 'PRIMER_INTERNAL_0_SEQUENCE=NA']
+2026-08-21 15:39:07,189 - INFO - Primer3_module_optimized.py - Data_primer_876: ['PRIMER_LEFT_0=161,20', 'PRIMER_RIGHT_0=384,20', 'PRIMER_LEFT_0_TM=60.179', 'PRIMER_RIGHT_0_TM=60.320', 'PRIMER_LEFT_0_GC_PERCENT=55.000', 'PRIMER_RIGHT_0_GC_PERCENT=55.000', 'PRIMER_LEFT_0_SELF_ANY_TH=13.26', 'PRIMER_RIGHT_0_SELF_ANY_TH=0.00', 'PRIMER_LEFT_0_SELF_END_TH=0.00', 'PRIMER_RIGHT_0_SELF_END_TH=0.00', 'PRIMER_LEFT_0_HAIRPIN_TH=44.22', 'PRIMER_RIGHT_0_HAIRPIN_TH=0.00', 'PRIMER_LEFT_0_END_STABILITY=4.1000', 'PRIMER_RIGHT_0_END_STABILITY=4.6300', 'PRIMER_PAIR_0_COMPL_ANY_TH=0.00', 'PRIMER_PAIR_0_COMPL_END_TH=0.00', 'PRIMER_PAIR_0_PRODUCT_SIZE=224']
+2026-08-21 15:39:07,189 - INFO - Primer3_module_optimized.py - Target_187: SEQUENCE_TEMPLATE=CAAGGANGTTTCGATGACNNCTGCCAGCCTCCGTTCCGGCTCACCGTTNCCCNCCCTGGCGACCTGGTCGCTGTGGCTGCTGGGCGCGCTGCTGCTGGTGTTNGTGGTGGCGGTGCCGATGGATGTCACCCAGCAGNTGGTGTTNTCCGGCGTGCTGTTNGGCGTGGCCCTGGCNGTGCGCAACCGCGGCGGGCGCGTGGTCATCCTGATGATGATGGGNNTGTCGCTGGCNGTGTCGTGCCGCTACATCTGGTGGCGCACNACCCAGACNATGGGCGNNGGCAGNGCNGTGGATTTCATCCTNGGCCTGGGCNTGCTNGGNGCNGAGTTGTANGCNTTCGTNATNCTGGTGCTGGGCTATTTCCAGGTGCTNTGGCCGCTCAATCGCAAGCCGGTGCCNNTGCCNGCNGACCAGNGCCTNTGGCCGAGCGTGGATGTGTTCATCCCCACCTACAACGAGCCGTTGTCNGTGGTNCGCACCAC
+2026-08-21 15:39:07,189 - INFO - Primer3_module_optimized.py - Primer_187: ['PRIMER_LEFT_0_SEQUENCE=CGATGGATGTCACCCAGCAG', 'PRIMER_RIGHT_0_SEQUENCE=TGGAAATAGCCCAGCACCAG', 'PRIMER_INTERNAL_0_SEQUENCE=NA']
+2026-08-21 15:39:07,190 - INFO - Primer3_module_optimized.py - Data_primer_187: ['PRIMER_LEFT_0=116,20', 'PRIMER_RIGHT_0=365,20', 'PRIMER_LEFT_0_TM=60.813', 'PRIMER_RIGHT_0_TM=60.034', 'PRIMER_LEFT_0_GC_PERCENT=60.000', 'PRIMER_RIGHT_0_GC_PERCENT=55.000', 'PRIMER_LEFT_0_SELF_ANY_TH=1.57', 'PRIMER_RIGHT_0_SELF_ANY_TH=0.00', 'PRIMER_LEFT_0_SELF_END_TH=0.00', 'PRIMER_RIGHT_0_SELF_END_TH=0.00', 'PRIMER_LEFT_0_HAIRPIN_TH=39.90', 'PRIMER_RIGHT_0_HAIRPIN_TH=0.00', 'PRIMER_LEFT_0_END_STABILITY=4.2400', 'PRIMER_RIGHT_0_END_STABILITY=4.0000', 'PRIMER_PAIR_0_COMPL_ANY_TH=0.00', 'PRIMER_PAIR_0_COMPL_END_TH=0.00', 'PRIMER_PAIR_0_PRODUCT_SIZE=250']
+2026-08-21 15:39:07,191 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Target_589.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.TARGETS
+2026-08-21 15:39:07,191 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Target_1932.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.TARGETS
+2026-08-21 15:39:07,191 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Target_187.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.TARGETS
+2026-08-21 15:39:07,191 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Target_876.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.TARGETS
+2026-08-21 15:39:07,192 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Primer_876.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS
+2026-08-21 15:39:07,192 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Primer_187.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS
+2026-08-21 15:39:07,192 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Primer_589.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS
+2026-08-21 15:39:07,193 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Primer_1932.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS
+2026-08-21 15:39:07,193 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Data_primer_876.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/primer_data
+2026-08-21 15:39:07,193 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Data_primer_1932.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/primer_data
+2026-08-21 15:39:07,193 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Data_primer_187.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/primer_data
+2026-08-21 15:39:07,194 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/21-08-2026_15h39min06s_Data_primer_589.txt to /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/primer_data
+2026-08-21 15:39:07,194 - INFO - Primer3_module_optimized.py - Primer3_module.py ran to completion: exit status 0
+2026-08-21 15:39:08,751 - INFO - Primer_Testing_module_optimized.py - Testing your primers in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/21-08-2026_15h39min06s_Primer_876.txt:
+
+2026-08-21 15:39:08,751 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers GCTCAACGTCAGCATCAACG (forward) and AGCTGTTCTTGCACTCCTCG (reverse).
+2026-08-21 15:39:14,956 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 26959 characters.
+2026-08-21 15:39:14,957 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers GCTCAACGTCAGCATCAACG (forward) and AGCTGTTCTTGCACTCCTCG (reverse).
+2026-08-21 15:40:00,930 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 26959 characters.
+2026-08-21 15:40:00,930 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers GCTCAACGTCAGCATCAACG (forward) and AGCTGTTCTTGCACTCCTCG (reverse).
+2026-08-21 15:40:45,328 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 26959 characters.
+2026-08-21 15:40:45,328 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers GCTCAACGTCAGCATCAACG (forward) and AGCTGTTCTTGCACTCCTCG (reverse).
+2026-08-21 15:41:31,391 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 372618 characters.
+2026-08-21 15:41:31,393 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers GCTCAACGTCAGCATCAACG (forward) and AGCTGTTCTTGCACTCCTCG (reverse).
+2026-08-21 15:41:39,523 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 15:41:39,524 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 0 mismatches
+2026-08-21 15:41:39,524 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 0
+2026-08-21 15:41:39,524 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers GCTCAACGTCAGCATCAACG (forward) and AGCTGTTCTTGCACTCCTCG (reverse).
+2026-08-21 15:42:42,112 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 15:42:42,113 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 1 mismatches
+2026-08-21 15:42:42,113 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 1
+2026-08-21 15:42:42,113 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers GCTCAACGTCAGCATCAACG (forward) and AGCTGTTCTTGCACTCCTCG (reverse).
+2026-08-21 15:43:44,432 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 15:43:44,433 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 2 mismatches
+2026-08-21 15:43:44,433 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 2
+2026-08-21 15:43:44,433 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers GCTCAACGTCAGCATCAACG (forward) and AGCTGTTCTTGCACTCCTCG (reverse).
+2026-08-21 15:44:46,091 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 15:44:46,091 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 3 mismatches
+2026-08-21 15:44:46,091 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 3
+2026-08-21 15:44:46,092 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers GCTCAACGTCAGCATCAACG (forward) and AGCTGTTCTTGCACTCCTCG (reverse).
+2026-08-21 15:45:52,033 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 280923579 characters.
+2026-08-21 15:45:52,040 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 4 mismatches
+2026-08-21 15:45:52,653 - INFO - Primer_Testing_module_optimized.py - Testing your primers in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/21-08-2026_15h39min06s_Primer_187.txt:
+
+2026-08-21 15:45:52,653 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers CGATGGATGTCACCCAGCAG (forward) and TGGAAATAGCCCAGCACCAG (reverse).
+2026-08-21 15:45:58,633 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 29611 characters.
+2026-08-21 15:45:58,634 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers CGATGGATGTCACCCAGCAG (forward) and TGGAAATAGCCCAGCACCAG (reverse).
+2026-08-21 15:46:44,311 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 29611 characters.
+2026-08-21 15:46:44,312 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers CGATGGATGTCACCCAGCAG (forward) and TGGAAATAGCCCAGCACCAG (reverse).
+2026-08-21 15:47:28,886 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 29611 characters.
+2026-08-21 15:47:28,887 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers CGATGGATGTCACCCAGCAG (forward) and TGGAAATAGCCCAGCACCAG (reverse).
+2026-08-21 15:48:16,376 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 34207960 characters.
+2026-08-21 15:48:16,402 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers CGATGGATGTCACCCAGCAG (forward) and TGGAAATAGCCCAGCACCAG (reverse).
+2026-08-21 15:48:24,113 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 15:48:24,147 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 0 mismatches
+2026-08-21 15:48:24,147 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 0
+2026-08-21 15:48:24,147 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers CGATGGATGTCACCCAGCAG (forward) and TGGAAATAGCCCAGCACCAG (reverse).
+2026-08-21 15:49:27,388 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 15:49:27,389 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 1 mismatches
+2026-08-21 15:49:27,389 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 1
+2026-08-21 15:49:27,389 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers CGATGGATGTCACCCAGCAG (forward) and TGGAAATAGCCCAGCACCAG (reverse).
+2026-08-21 15:50:30,050 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 15:50:30,051 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 2 mismatches
+2026-08-21 15:50:30,051 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 2
+2026-08-21 15:50:30,051 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers CGATGGATGTCACCCAGCAG (forward) and TGGAAATAGCCCAGCACCAG (reverse).
+2026-08-21 15:51:35,051 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 100981900 characters.
+2026-08-21 15:51:35,052 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 3 mismatches
+2026-08-21 15:51:35,133 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers CGATGGATGTCACCCAGCAG (forward) and TGGAAATAGCCCAGCACCAG (reverse).
+2026-08-21 15:52:40,865 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 364371116 characters.
+2026-08-21 15:52:40,877 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 4 mismatches
+2026-08-21 15:52:41,529 - INFO - Primer_Testing_module_optimized.py - Testing your primers in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/21-08-2026_15h39min06s_Primer_589.txt:
+
+2026-08-21 15:52:41,530 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers GCCTGGACGCTCTACAACAT (forward) and CCACGTTCACGACTCCAGAT (reverse).
+2026-08-21 15:52:47,344 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 58885 characters.
+2026-08-21 15:52:47,345 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers GCCTGGACGCTCTACAACAT (forward) and CCACGTTCACGACTCCAGAT (reverse).
+2026-08-21 15:53:33,286 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 58885 characters.
+2026-08-21 15:53:33,287 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers GCCTGGACGCTCTACAACAT (forward) and CCACGTTCACGACTCCAGAT (reverse).
+2026-08-21 15:54:17,792 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 58885 characters.
+2026-08-21 15:54:17,792 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers GCCTGGACGCTCTACAACAT (forward) and CCACGTTCACGACTCCAGAT (reverse).
+2026-08-21 15:55:03,426 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 58885 characters.
+2026-08-21 15:55:03,427 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers GCCTGGACGCTCTACAACAT (forward) and CCACGTTCACGACTCCAGAT (reverse).
+2026-08-21 15:55:11,737 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 15:55:11,776 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 0 mismatches
+2026-08-21 15:55:11,776 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 0
+2026-08-21 15:55:11,776 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers GCCTGGACGCTCTACAACAT (forward) and CCACGTTCACGACTCCAGAT (reverse).
+2026-08-21 15:56:14,817 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 15:56:14,817 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 1 mismatches
+2026-08-21 15:56:14,818 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 1
+2026-08-21 15:56:14,818 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers GCCTGGACGCTCTACAACAT (forward) and CCACGTTCACGACTCCAGAT (reverse).
+2026-08-21 15:57:17,327 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 15:57:17,328 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 2 mismatches
+2026-08-21 15:57:17,328 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 2
+2026-08-21 15:57:17,328 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers GCCTGGACGCTCTACAACAT (forward) and CCACGTTCACGACTCCAGAT (reverse).
+2026-08-21 15:58:20,036 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 256 characters.
+2026-08-21 15:58:20,036 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 3 mismatches
+2026-08-21 15:58:20,036 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers GCCTGGACGCTCTACAACAT (forward) and CCACGTTCACGACTCCAGAT (reverse).
+2026-08-21 15:59:23,977 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 144005566 characters.
+2026-08-21 15:59:23,978 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 4 mismatches
+2026-08-21 15:59:24,213 - INFO - Primer_Testing_module_optimized.py - Testing your primers in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/21-08-2026_15h39min06s_Primer_1932.txt:
+
+2026-08-21 15:59:24,213 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers AGGAGCAGAACATCATCGGC (forward) and GTACTGCATGGCGGTCAGAT (reverse).
+2026-08-21 15:59:29,887 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 40423 characters.
+2026-08-21 15:59:29,888 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers AGGAGCAGAACATCATCGGC (forward) and GTACTGCATGGCGGTCAGAT (reverse).
+2026-08-21 16:00:15,596 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 40423 characters.
+2026-08-21 16:00:15,596 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers AGGAGCAGAACATCATCGGC (forward) and GTACTGCATGGCGGTCAGAT (reverse).
+2026-08-21 16:01:01,256 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 40423 characters.
+2026-08-21 16:01:01,257 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/target_concatenated.fasta with primers AGGAGCAGAACATCATCGGC (forward) and GTACTGCATGGCGGTCAGAT (reverse).
+2026-08-21 16:01:47,478 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 4494120 characters.
+2026-08-21 16:01:47,482 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers AGGAGCAGAACATCATCGGC (forward) and GTACTGCATGGCGGTCAGAT (reverse).
+2026-08-21 16:01:55,680 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 16:01:55,702 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 0 mismatches
+2026-08-21 16:01:55,702 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 0
+2026-08-21 16:01:55,703 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers AGGAGCAGAACATCATCGGC (forward) and GTACTGCATGGCGGTCAGAT (reverse).
+2026-08-21 16:02:57,156 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 16:02:57,157 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 1 mismatches
+2026-08-21 16:02:57,157 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 1
+2026-08-21 16:02:57,157 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers AGGAGCAGAACATCATCGGC (forward) and GTACTGCATGGCGGTCAGAT (reverse).
+2026-08-21 16:03:58,370 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-21 16:03:58,370 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 2 mismatches
+2026-08-21 16:03:58,370 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 2
+2026-08-21 16:03:58,371 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers AGGAGCAGAACATCATCGGC (forward) and GTACTGCATGGCGGTCAGAT (reverse).
+2026-08-21 16:05:02,317 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 3536015 characters.
+2026-08-21 16:05:02,318 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 3 mismatches
+2026-08-21 16:05:02,324 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/neighbour_concatenated.fasta with primers AGGAGCAGAACATCATCGGC (forward) and GTACTGCATGGCGGTCAGAT (reverse).
+2026-08-21 16:06:07,424 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 330471473 characters.
+2026-08-21 16:06:07,427 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 4 mismatches
+2026-08-21 16:06:08,005 - INFO - Primer_Testing_module_optimized.py - Running blastx on the targets...
+2026-08-21 16:42:09,141 - INFO - Primer_Testing_module_optimized.py - Moving files with seqkit_amplicon_against in name from /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS into /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.P3.PRIMERS/in_silico_tests...
+2026-08-21 16:42:09,144 - INFO - Primer_Testing_module_optimized.py - Primer_Testing_module.py ran to completion: exit status 0
+2026-08-21 16:42:09,391 - INFO - Primer_Testing_module_optimized.py - Concatenated files deleted.
+2026-08-21 16:42:10,298 - INFO - Summarize_results_module_improved.py - Starting to run the Summarize_results module. Logger is initialized.
+2026-08-21 16:42:10,302 - INFO - Summarize_results_module_improved.py - /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.target has 102 entries and /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr/FUR.neighbour has 136 entries.
+2026-08-21 16:42:10,302 - INFO - Summarize_results_module_improved.py - Retrieving Primers and obtaining amplicon length...
+2026-08-21 16:42:10,303 - INFO - Summarize_results_module_improved.py - Assessing the in silico PCR results and determining Specificity and Sensitivity...
+2026-08-21 16:42:10,303 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-21 16:42:10,306 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-21 16:42:10,306 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-21 16:42:10,934 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVX010000003.1', '308428', '65979', '.', '0', '-']
+2026-08-21 16:42:10,934 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVX010000007.1', '186559', '37464', '.', '0', '+']
+2026-08-21 16:42:10,934 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVX010000008.1', '116561', '60470', '.', '0', '+']
+2026-08-21 16:42:10,948 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIMP010000002.1', '303590', '61161', '.', '0', '-']
+2026-08-21 16:42:10,948 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIMP010000005.1', '263742', '114510', '.', '0', '-']
+2026-08-21 16:42:10,949 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIMP010000018.1', '59728', '3637', '.', '0', '-']
+2026-08-21 16:42:10,949 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWI010000004.1', '54216', '39493', '.', '0', '+']
+2026-08-21 16:42:10,949 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWI010000007.1', '211215', '95312', '.', '0', '+']
+2026-08-21 16:42:10,949 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWI010000008.1', '94604', '24098', '.', '0', '-']
+2026-08-21 16:42:10,949 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAWXXG010000005.1', '127988', '5110', '.', '0', '+']
+2026-08-21 16:42:10,949 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZR01000019.1', '61672', '17716', '.', '0', '+']
+2026-08-21 16:42:10,949 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZR01000003.1', '337786', '323067', '.', '0', '-']
+2026-08-21 16:42:10,961 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZP01000005.1', '186951', '37514', '.', '0', '+']
+2026-08-21 16:42:10,962 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZP01000009.1', '80347', '24256', '.', '0', '+']
+2026-08-21 16:42:10,962 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZQ01000029.1', '58091', '16824', '.', '0', '+']
+2026-08-21 16:42:10,962 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZQ01000008.1', '128223', '102779', '.', '0', '-']
+2026-08-21 16:42:10,986 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVT010000001.1', '378258', '135857', '.', '0', '+']
+2026-08-21 16:42:10,987 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVT010000006.1', '263765', '114510', '.', '0', '-']
+2026-08-21 16:42:10,987 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVT010000007.1', '116561', '60470', '.', '0', '+']
+2026-08-21 16:42:11,010 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWV01000032.1', '109383', '66900', '.', '0', '-']
+2026-08-21 16:42:11,010 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWV01000040.1', '334903', '320177', '.', '0', '-']
+2026-08-21 16:42:11,010 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWV01000041.1', '138374', '69485', '.', '0', '-']
+2026-08-21 16:42:11,010 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXF010000003.1', '308441', '65979', '.', '0', '-']
+2026-08-21 16:42:11,010 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXF010000006.1', '186405', '37464', '.', '0', '+']
+2026-08-21 16:42:11,010 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXF010000015.1', '59728', '3637', '.', '0', '-']
+2026-08-21 16:42:11,018 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIQU010000009.1', '121158', '77746', '.', '0', '-']
+2026-08-21 16:42:11,034 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMV010000031.1', '46110', '3627', '.', '0', '-']
+2026-08-21 16:42:11,035 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMV010000039.1', '18190', '3464', '.', '0', '+']
+2026-08-21 16:42:11,035 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMV010000005.1', '202885', '133926', '.', '0', '+']
+2026-08-21 16:42:11,035 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRQ010000024.1', '57125', '42400', '.', '0', '+']
+2026-08-21 16:42:11,035 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWZ01000043.1', '30286', '4842', '.', '0', '-']
+2026-08-21 16:42:11,035 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWZ01000054.1', '82058', '40791', '.', '0', '-']
+2026-08-21 16:42:11,035 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRT010000023.1', '35592', '20870', '.', '0', '-']
+2026-08-21 16:42:11,035 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRT010000031.1', '45943', '3627', '.', '0', '-']
+2026-08-21 16:42:11,044 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXF01000009.1', '54484', '39761', '.', '0', '+']
+2026-08-21 16:42:11,044 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWV010000003.1', '308410', '65979', '.', '0', '-']
+2026-08-21 16:42:11,044 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWV010000005.1', '263441', '114510', '.', '0', '-']
+2026-08-21 16:42:11,044 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWV010000006.1', '117011', '60920', '.', '0', '+']
+2026-08-21 16:42:11,055 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWW01000014.1', '93556', '37465', '.', '0', '-']
+2026-08-21 16:42:11,055 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWW01000025.1', '264144', '114744', '.', '0', '-']
+2026-08-21 16:42:11,056 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGQK010000002.1', '144340', '28384', '.', '0', '+']
+2026-08-21 16:42:11,056 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGQK010000003.1', '206827', '163337', '.', '0', '+']
+2026-08-21 16:42:11,056 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGQK010000003.1', '237690', '146670', '.', '0', '-']
+2026-08-21 16:42:11,056 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWA010000003.1', '290830', '48393', '.', '0', '+']
+2026-08-21 16:42:11,056 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWA010000006.1', '186395', '37464', '.', '0', '+']
+2026-08-21 16:42:11,056 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWA010000015.1', '59728', '3637', '.', '0', '-']
+2026-08-21 16:42:11,056 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXB010000003.1', '290844', '48393', '.', '0', '+']
+2026-08-21 16:42:11,056 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXB010000005.1', '186899', '37464', '.', '0', '+']
+2026-08-21 16:42:11,056 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXB010000009.1', '216343', '160252', '.', '0', '-']
+2026-08-21 16:42:11,062 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXG010000003.1', '308429', '65979', '.', '0', '-']
+2026-08-21 16:42:11,062 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXG010000005.1', '186405', '37464', '.', '0', '+']
+2026-08-21 16:42:11,063 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXG010000006.1', '216357', '160266', '.', '0', '-']
+2026-08-21 16:42:11,063 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWF010000002.1', '323366', '308643', '.', '0', '-']
+2026-08-21 16:42:11,063 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWF010000006.1', '211013', '95124', '.', '0', '+']
+2026-08-21 16:42:11,063 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWW010000001.1', '308410', '65979', '.', '0', '-']
+2026-08-21 16:42:11,063 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWW010000008.1', '264749', '115322', '.', '0', '-']
+2026-08-21 16:42:11,063 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWW010000009.1', '216343', '160252', '.', '0', '-']
+2026-08-21 16:42:11,063 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWB010000003.1', '181387', '46783', '.', '0', '+']
+2026-08-21 16:42:11,063 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWB010000007.1', '82012', '40745', '.', '0', '-']
+2026-08-21 16:42:11,063 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXP010000002.1', '253526', '11075', '.', '0', '+']
+2026-08-21 16:42:11,063 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXP010000004.1', '216343', '160252', '.', '0', '-']
+2026-08-21 16:42:11,064 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZO01000004.1', '186941', '37514', '.', '0', '+']
+2026-08-21 16:42:11,064 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZO01000009.1', '216407', '160316', '.', '0', '-']
+2026-08-21 16:42:11,064 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOY010000002.1', '124022', '109299', '.', '0', '+']
+2026-08-21 16:42:11,073 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYISN010000016.1', '98579', '28148', '.', '0', '+']
+2026-08-21 16:42:11,073 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYISN010000025.1', '54269', '10230', '.', '0', '-']
+2026-08-21 16:42:11,090 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOGB010000005.1', '137350', '44663', '.', '0', '+']
+2026-08-21 16:42:11,090 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOGB010000005.1', '120235', '76065', '.', '0', '-']
+2026-08-21 16:42:11,101 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWY010000003.1', '308429', '65979', '.', '0', '-']
+2026-08-21 16:42:11,101 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWY010000005.1', '186901', '37464', '.', '0', '+']
+2026-08-21 16:42:11,101 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWY010000024.1', '62327', '6236', '.', '0', '-']
+2026-08-21 16:42:11,102 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITJ010000030.1', '47725', '3627', '.', '0', '-']
+2026-08-21 16:42:11,102 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFND010000016.1', '59728', '3637', '.', '0', '-']
+2026-08-21 16:42:11,102 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFND010000004.1', '308416', '65979', '.', '0', '-']
+2026-08-21 16:42:11,102 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFND010000007.1', '186373', '37464', '.', '0', '+']
+2026-08-21 16:42:11,117 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGPZ010000010.1', '52908', '11088', '.', '0', '-']
+2026-08-21 16:42:11,117 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXN010000001.1', '253513', '11076', '.', '0', '+']
+2026-08-21 16:42:11,117 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXN010000004.1', '216350', '160259', '.', '0', '-']
+2026-08-21 16:42:11,117 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRK010000002.1', '268038', '84736', '.', '0', '-']
+2026-08-21 16:42:11,117 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRK010000006.1', '58587', '43861', '.', '0', '+']
+2026-08-21 16:42:11,117 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRK010000034.1', '55592', '12173', '.', '0', '+']
+2026-08-21 16:42:11,118 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOL010000001.1', '123872', '109149', '.', '0', '+']
+2026-08-21 16:42:11,118 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXN01000015.1', '75016', '33132', '.', '0', '+']
+2026-08-21 16:42:11,118 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXN01000015.1', '105879', '15582', '.', '0', '-']
+2026-08-21 16:42:11,135 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINM010000001.1', '261191', '246468', '.', '0', '-']
+2026-08-21 16:42:11,135 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXA010000011.1', '136265', '20369', '.', '0', '-']
+2026-08-21 16:42:11,135 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXA010000025.1', '18297', '3574', '.', '0', '-']
+2026-08-21 16:42:11,135 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXA010000003.1', '290844', '48393', '.', '0', '+']
+2026-08-21 16:42:11,135 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXA010000005.1', '186571', '37464', '.', '0', '+']
+2026-08-21 16:42:11,135 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXA010000008.1', '216343', '160252', '.', '0', '-']
+2026-08-21 16:42:11,147 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXH010000003.1', '308404', '65979', '.', '0', '-']
+2026-08-21 16:42:11,148 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXH010000004.1', '186536', '37464', '.', '0', '+']
+2026-08-21 16:42:11,148 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXH010000010.1', '59728', '3637', '.', '0', '-']
+2026-08-21 16:42:11,148 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXH010000003.1', '253526', '11082', '.', '0', '+']
+2026-08-21 16:42:11,148 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXH010000005.1', '186572', '37464', '.', '0', '+']
+2026-08-21 16:42:11,148 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXH010000015.1', '59728', '3637', '.', '0', '-']
+2026-08-21 16:42:11,148 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWZ010000003.1', '323153', '308430', '.', '0', '-']
+2026-08-21 16:42:11,148 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWZ010000010.1', '121064', '5161', '.', '0', '+']
+2026-08-21 16:42:11,148 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRI010000009.1', '140678', '125955', '.', '0', '-']
+2026-08-21 16:42:11,148 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKQ010000006.1', '220271', '176101', '.', '0', '+']
+2026-08-21 16:42:11,148 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKQ010000008.1', '144460', '63057', '.', '0', '-']
+2026-08-21 16:42:11,160 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWU010000003.1', '308410', '65979', '.', '0', '-']
+2026-08-21 16:42:11,161 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWU010000007.1', '263793', '114694', '.', '0', '-']
+2026-08-21 16:42:11,161 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWU010000009.1', '216343', '160252', '.', '0', '-']
+2026-08-21 16:42:11,161 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPB010000002.1', '236798', '134458', '.', '0', '+']
+2026-08-21 16:42:11,161 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPB010000008.1', '103449', '88726', '.', '0', '+']
+2026-08-21 16:42:11,161 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPI010000003.1', '193106', '90788', '.', '0', '+']
+2026-08-21 16:42:11,161 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPI010000008.1', '140836', '126113', '.', '0', '-']
+2026-08-21 16:42:11,162 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITI010000019.1', '49370', '34650', '.', '0', '-']
+2026-08-21 16:42:11,162 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITI010000031.1', '55372', '11094', '.', '0', '+']
+2026-08-21 16:42:11,172 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVZ010000003.1', '290842', '48393', '.', '0', '+']
+2026-08-21 16:42:11,172 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVZ010000007.1', '186391', '37464', '.', '0', '+']
+2026-08-21 16:42:11,172 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVZ010000008.1', '216430', '160339', '.', '0', '-']
+2026-08-21 16:42:11,182 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVY010000003.1', '290830', '48393', '.', '0', '+']
+2026-08-21 16:42:11,183 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVY010000008.1', '116554', '60463', '.', '0', '+']
+2026-08-21 16:42:11,183 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXM010000003.1', '290844', '48393', '.', '0', '+']
+2026-08-21 16:42:11,183 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXM010000005.1', '186696', '37464', '.', '0', '+']
+2026-08-21 16:42:11,183 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXM010000014.1', '116403', '60312', '.', '0', '+']
+2026-08-21 16:42:11,191 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVW010000003.1', '308380', '65979', '.', '0', '-']
+2026-08-21 16:42:11,191 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVW010000005.1', '186559', '37464', '.', '0', '+']
+2026-08-21 16:42:11,191 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVW010000008.1', '216437', '160346', '.', '0', '-']
+2026-08-21 16:42:11,191 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVU010000003.1', '290794', '48393', '.', '0', '+']
+2026-08-21 16:42:11,192 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVU010000007.1', '186559', '37464', '.', '0', '+']
+2026-08-21 16:42:11,192 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVU010000008.1', '117004', '60913', '.', '0', '+']
+2026-08-21 16:42:11,192 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWY01000026.1', '169173', '20159', '.', '0', '+']
+2026-08-21 16:42:11,192 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWY01000054.1', '143067', '99321', '.', '0', '-']
+2026-08-21 16:42:11,192 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWY01000057.1', '117618', '12241', '.', '0', '+']
+2026-08-21 16:42:11,192 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066928.1', '267251', '225984', '.', '0', '+']
+2026-08-21 16:42:11,197 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPA010000001.1', '103239', '88516', '.', '0', '+']
+2026-08-21 16:42:11,197 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPA010000002.1', '132957', '30617', '.', '0', '-']
+2026-08-21 16:42:11,197 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITE010000001.1', '103167', '88444', '.', '0', '+']
+2026-08-21 16:42:11,197 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITE010000004.1', '214086', '143580', '.', '0', '+']
+2026-08-21 16:42:11,197 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWD010000006.1', '263960', '114560', '.', '0', '-']
+2026-08-21 16:42:11,197 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWD010000007.1', '216370', '160279', '.', '0', '-']
+2026-08-21 16:42:11,225 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPK010000002.1', '58672', '16300', '.', '0', '-']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPK010000030.1', '74334', '30236', '.', '0', '+']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVV010000003.1', '290787', '48386', '.', '0', '+']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVV010000004.1', '298405', '148982', '.', '0', '-']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVV010000008.1', '216437', '160346', '.', '0', '-']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFV010000004.1', '215894', '161234', '.', '0', '-']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFV010000007.1', '134907', '20063', '.', '0', '-']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKD010000003.1', '263748', '249025', '.', '0', '-']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKD010000004.1', '133490', '62995', '.', '0', '-']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXO010000029.1', '54203', '39480', '.', '0', '+']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYILS010000002.1', '219961', '205238', '.', '0', '-']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYILS010000007.1', '167448', '123413', '.', '0', '-']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXE010000002.1', '308416', '65979', '.', '0', '-']
+2026-08-21 16:42:11,226 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXE010000005.1', '186891', '37464', '.', '0', '+']
+2026-08-21 16:42:11,227 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXE010000024.1', '59594', '3637', '.', '0', '-']
+2026-08-21 16:42:11,227 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITA010000003.1', '129147', '47797', '.', '0', '+']
+2026-08-21 16:42:11,227 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITA010000027.1', '54098', '39375', '.', '0', '+']
+2026-08-21 16:42:11,227 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITA010000032.1', '47672', '3629', '.', '0', '-']
+2026-08-21 16:42:11,227 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWU010000033.1', '18221', '3498', '.', '0', '-']
+2026-08-21 16:42:11,235 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINP010000001.1', '175202', '160479', '.', '0', '+']
+2026-08-21 16:42:11,235 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWE010000003.1', '308430', '65979', '.', '0', '-']
+2026-08-21 16:42:11,235 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWE010000005.1', '186899', '37464', '.', '0', '+']
+2026-08-21 16:42:11,235 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWE010000009.1', '216343', '160252', '.', '0', '-']
+2026-08-21 16:42:11,235 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVS010000003.1', '290830', '48393', '.', '0', '+']
+2026-08-21 16:42:11,236 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVS010000007.1', '263669', '114560', '.', '0', '-']
+2026-08-21 16:42:11,236 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVS010000008.1', '116554', '60463', '.', '0', '+']
+2026-08-21 16:42:11,236 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFNE010000004.1', '56772', '31322', '.', '0', '+']
+2026-08-21 16:42:11,236 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFNE010000005.1', '183778', '142511', '.', '0', '+']
+2026-08-21 16:42:11,236 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXG01000024.1', '54484', '39761', '.', '0', '+']
+2026-08-21 16:42:11,236 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXG01000028.1', '246947', '144629', '.', '0', '+']
+2026-08-21 16:42:11,236 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWC010000001.1', '182050', '47451', '.', '0', '+']
+2026-08-21 16:42:11,236 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWC010000003.1', '391686', '366248', '.', '0', '-']
+2026-08-21 16:42:11,236 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWC010000007.1', '82012', '40745', '.', '0', '-']
+2026-08-21 16:42:11,236 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWV010000002.1', '98690', '57423', '.', '0', '+']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWZ010000002.1', '147675', '13355', '.', '0', '+']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWZ010000017.1', '44896', '3629', '.', '0', '-']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWZ010000036.1', '24751', '3489', '.', '0', '+']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWX010000003.1', '308402', '65979', '.', '0', '-']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWX010000004.1', '186383', '37464', '.', '0', '+']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWX010000015.1', '59728', '3637', '.', '0', '-']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUINR010000003.1', '207992', '164482', '.', '0', '+']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIUP010000002.1', '236964', '134871', '.', '0', '+']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIUP010000031.1', '44826', '2457', '.', '0', '+']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIUP010000004.1', '55404', '11464', '.', '0', '+']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWH010000003.1', '54216', '39493', '.', '0', '+']
+2026-08-21 16:42:11,242 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWH010000007.1', '210841', '94938', '.', '0', '+']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWH010000008.1', '94604', '24098', '.', '0', '-']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIMZ010000036.1', '47119', '3629', '.', '0', '-']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOP010000001.1', '123872', '109149', '.', '0', '+']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOP010000002.1', '236801', '134461', '.', '0', '+']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVR010000003.1', '308416', '65979', '.', '0', '-']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVR010000015.1', '62327', '6236', '.', '0', '-']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWY010000003.1', '308404', '65979', '.', '0', '-']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWY010000004.1', '297961', '149030', '.', '0', '-']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWY010000007.1', '116568', '60477', '.', '0', '+']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAWXXF010000004.1', '135778', '12900', '.', '0', '+']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXD010000003.1', '308430', '65979', '.', '0', '-']
+2026-08-21 16:42:11,243 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXD010000005.1', '264129', '114694', '.', '0', '-']
+2026-08-21 16:42:11,244 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXD010000016.1', '112989', '56898', '.', '0', '+']
+2026-08-21 16:42:11,244 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXL010000002.1', '253519', '11082', '.', '0', '+']
+2026-08-21 16:42:11,244 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXL010000003.1', '253064', '104133', '.', '0', '-']
+2026-08-21 16:42:11,244 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXL010000013.1', '59728', '3637', '.', '0', '-']
+2026-08-21 16:42:11,244 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMU010000002.1', '324043', '309319', '.', '0', '-']
+2026-08-21 16:42:11,244 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMU010000021.1', '68125', '24681', '.', '0', '-']
+2026-08-21 16:42:11,244 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFY010000014.1', '101502', '76064', '.', '0', '-']
+2026-08-21 16:42:11,244 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFY010000008.1', '81935', '40668', '.', '0', '-']
+2026-08-21 16:42:11,261 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINY010000001.1', '54434', '39711', '.', '0', '+']
+2026-08-21 16:42:11,261 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOC010000001.1', '54434', '39711', '.', '0', '+']
+2026-08-21 16:42:11,271 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAWXXH010000001.1', '127981', '5103', '.', '0', '+']
+2026-08-21 16:42:11,272 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMZ010000002.1', '167068', '96610', '.', '0', '-']
+2026-08-21 16:42:11,272 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMZ010000009.1', '68615', '24565', '.', '0', '-']
+2026-08-21 16:42:11,272 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPO010000003.1', '193106', '90788', '.', '0', '+']
+2026-08-21 16:42:11,272 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPO010000008.1', '140836', '126113', '.', '0', '-']
+2026-08-21 16:42:11,272 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-21 16:42:11,302 - INFO - Summarize_results_module_improved.py - Retrieving the blastx results of the targets, if entrez direct (eutils) is installed, also check NCBI annotation...
+2026-08-21 16:42:11,302 - INFO - Summarize_results_module_improved.py - running handle_blasts_and_efetch function to find highest scoring blast hits and determine what they are or run seqkit locate to generate bed files. 
+2026-08-21 16:42:19,552 - INFO - Summarize_results_module_improved.py - Printing results to outfile. The results summary files 'Results.txt' & 'Results.html' is found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes.
+2026-08-21 16:42:19,552 - INFO - Summarize_results_module_improved.py - Writing results to the results file Results.txt in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr
+2026-08-21 16:42:19,555 - INFO - Summarize_results_module_improved.py - Done!
+ Generating html...
+2026-08-21 16:42:19,569 - INFO - Summarize_results_module_improved.py - Retrieving Primers and obtaining amplicon length...
+2026-08-21 16:42:19,570 - INFO - Summarize_results_module_improved.py - Assessing the in silico PCR results and determining Specificity and Sensitivity...
+2026-08-21 16:42:19,571 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-21 16:42:19,630 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066930.1', '3777755', '1060551', '.', '0', '-']
+2026-08-21 16:42:19,633 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAHBQV010000001.1', '3792110', '1081531', '.', '0', '+']
+2026-08-21 16:42:19,643 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP058243.1', '3800843', '1088851', '.', '0', '+']
+2026-08-21 16:42:19,646 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CM002637.1', '3660388', '1079396', '.', '0', '+']
+2026-08-21 16:42:19,655 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066931.1', '4029567', '1193624', '.', '0', '+']
+2026-08-21 16:42:19,656 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKY010000003.1', '453188', '32464', '.', '0', '-']
+2026-08-21 16:42:19,666 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-21 16:42:19,669 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-21 16:42:19,808 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067006.1', '3847960', '1097832', '.', '0', '+']
+2026-08-21 16:42:19,808 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067006.1', '2492112', '2109066', '.', '0', '-']
+2026-08-21 16:42:19,812 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP142005.2', '3848129', '3041648', '.', '0', '-']
+2026-08-21 16:42:19,813 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066997.1', '2656762', '2201308', '.', '0', '-']
+2026-08-21 16:42:19,819 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066984.1', '2534996', '2157884', '.', '0', '+']
+2026-08-21 16:42:19,820 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066984.1', '3537653', '855849', '.', '0', '-']
+2026-08-21 16:42:19,820 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066925.1', '1888201', '1147047', '.', '0', '+']
+2026-08-21 16:42:19,821 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP142085.2', '2495707', '2131949', '.', '0', '-']
+2026-08-21 16:42:19,826 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067004.1', '3925505', '1220096', '.', '0', '-']
+2026-08-21 16:42:19,831 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066982.1', '2733757', '2356645', '.', '0', '+']
+2026-08-21 16:42:19,831 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066982.1', '3736407', '1054617', '.', '0', '-']
+2026-08-21 16:42:19,847 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066999.1', '3888198', '1203694', '.', '0', '+']
+2026-08-21 16:42:19,847 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066999.1', '2583500', '2206388', '.', '0', '-']
+2026-08-21 16:42:19,848 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066929.1', '2618292', '2253647', '.', '0', '-']
+2026-08-21 16:42:19,855 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066995.1', '3939393', '1231614', '.', '0', '-']
+2026-08-21 16:42:19,857 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066990.1', '3939925', '1209348', '.', '0', '-']
+2026-08-21 16:42:19,857 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067002.1', '2789717', '594167', '.', '0', '+']
+2026-08-21 16:42:19,861 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066986.1', '3879833', '1194907', '.', '0', '+']
+2026-08-21 16:42:19,861 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066986.1', '2575026', '2197565', '.', '0', '-']
+2026-08-21 16:42:19,864 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066993.1', '3936739', '1231330', '.', '0', '-']
+2026-08-21 16:42:19,866 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066988.1', '3931391', '1200801', '.', '0', '-']
+2026-08-21 16:42:19,866 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066958.1', '2008605', '1200247', '.', '0', '+']
+2026-08-21 16:42:19,875 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066983.1', '2735228', '2358116', '.', '0', '+']
+2026-08-21 16:42:19,875 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066983.1', '3737927', '1054659', '.', '0', '-']
+2026-08-21 16:42:19,876 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066994.1', '3801231', '1093423', '.', '0', '+']
+2026-08-21 16:42:19,882 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066987.1', '3773993', '1043425', '.', '0', '+']
+2026-08-21 16:42:19,888 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066981.1', '3876856', '1193483', '.', '0', '+']
+2026-08-21 16:42:19,888 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066981.1', '2573433', '2196074', '.', '0', '-']
+2026-08-21 16:42:19,894 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066928.1', '2443891', '2063511', '.', '0', '+']
+2026-08-21 16:42:19,901 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP142006.1', '2495436', '2131495', '.', '0', '-']
+2026-08-21 16:42:19,901 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP169053.1', '2494367', '2131143', '.', '0', '-']
+2026-08-21 16:42:19,901 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066985.1', '2733745', '2356633', '.', '0', '+']
+2026-08-21 16:42:19,902 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066985.1', '3736399', '1054597', '.', '0', '-']
+2026-08-21 16:42:19,902 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP142085.1', '2497008', '2133038', '.', '0', '-']
+2026-08-21 16:42:19,911 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067001.1', '2261996', '1897535', '.', '0', '+']
+2026-08-21 16:42:19,912 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067001.1', '3270339', '598272', '.', '0', '-']
+2026-08-21 16:42:19,917 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066992.1', '3935263', '1224047', '.', '0', '-']
+2026-08-21 16:42:19,918 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066996.1', '3801440', '1093637', '.', '0', '+']
+2026-08-21 16:42:20,462 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVX010000002.1', '371842', '167443', '.', '0', '+']
+2026-08-21 16:42:20,479 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIMP010000001.1', '371325', '166926', '.', '0', '+']
+2026-08-21 16:42:20,480 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWI010000003.1', '283997', '261509', '.', '0', '+']
+2026-08-21 16:42:20,480 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWI010000003.1', '344204', '211294', '.', '0', '-']
+2026-08-21 16:42:20,481 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWI010000006.1', '173311', '36115', '.', '0', '+']
+2026-08-21 16:42:20,481 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAWXXG010000005.1', '95738', '60338', '.', '0', '-']
+2026-08-21 16:42:20,481 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZR01000013.1', '96596', '74109', '.', '0', '+']
+2026-08-21 16:42:20,482 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZR01000004.1', '45383', '3015', '.', '0', '+']
+2026-08-21 16:42:20,482 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZR01000006.1', '165383', '90343', '.', '0', '-']
+2026-08-21 16:42:20,488 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZP01000021.1', '44404', '713', '.', '0', '-']
+2026-08-21 16:42:20,488 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZP01000003.1', '342244', '298731', '.', '0', '+']
+2026-08-21 16:42:20,489 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZQ01000033.1', '47192', '2988', '.', '0', '+']
+2026-08-21 16:42:20,512 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVT010000003.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,532 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWV01000019.1', '45587', '3002', '.', '0', '+']
+2026-08-21 16:42:20,532 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWV01000019.1', '106891', '99279', '.', '0', '-']
+2026-08-21 16:42:20,532 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWV01000030.1', '149943', '13692', '.', '0', '-']
+2026-08-21 16:42:20,532 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWV01000051.1', '69879', '47391', '.', '0', '+']
+2026-08-21 16:42:20,533 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXF010000002.1', '371317', '166926', '.', '0', '+']
+2026-08-21 16:42:20,533 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXF010000012.1', '48776', '5269', '.', '0', '-']
+2026-08-21 16:42:20,540 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIQU010000005.1', '145030', '10242', '.', '0', '+']
+2026-08-21 16:42:20,540 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIQU010000006.1', '41063', '18575', '.', '0', '+']
+2026-08-21 16:42:20,555 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMV010000002.1', '134000', '60304', '.', '0', '+']
+2026-08-21 16:42:20,555 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMV010000022.1', '84301', '76689', '.', '0', '-']
+2026-08-21 16:42:20,555 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMV010000006.1', '150587', '14336', '.', '0', '-']
+2026-08-21 16:42:20,555 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMV010000007.1', '69827', '47339', '.', '0', '+']
+2026-08-21 16:42:20,556 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRQ010000010.1', '69653', '47166', '.', '0', '+']
+2026-08-21 16:42:20,556 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWZ01000032.1', '50028', '5856', '.', '0', '-']
+2026-08-21 16:42:20,557 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRT010000002.1', '201263', '63223', '.', '0', '-']
+2026-08-21 16:42:20,557 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRT010000010.1', '132707', '88818', '.', '0', '+']
+2026-08-21 16:42:20,557 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRT010000012.1', '91546', '69059', '.', '0', '+']
+2026-08-21 16:42:20,557 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRT010000038.1', '23219', '3235', '.', '0', '-']
+2026-08-21 16:42:20,565 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXF01000022.1', '45307', '44273', '.', '0', '-']
+2026-08-21 16:42:20,565 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXF01000037.1', '147360', '104830', '.', '0', '+']
+2026-08-21 16:42:20,565 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXF01000042.1', '98781', '76293', '.', '0', '-']
+2026-08-21 16:42:20,565 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWV010000002.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,572 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWW01000047.1', '53702', '10004', '.', '0', '+']
+2026-08-21 16:42:20,572 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWW01000049.1', '49162', '5655', '.', '0', '-']
+2026-08-21 16:42:20,572 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGQK010000006.1', '151046', '16251', '.', '0', '-']
+2026-08-21 16:42:20,572 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGQK010000007.1', '65941', '43454', '.', '0', '-']
+2026-08-21 16:42:20,572 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWA010000002.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,573 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXB010000002.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,573 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXB010000013.1', '149090', '105659', '.', '0', '+']
+2026-08-21 16:42:20,580 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXG010000002.1', '215481', '11090', '.', '0', '-']
+2026-08-21 16:42:20,581 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWF010000001.1', '173686', '40776', '.', '0', '+']
+2026-08-21 16:42:20,581 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWF010000001.1', '123471', '100983', '.', '0', '-']
+2026-08-21 16:42:20,581 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWF010000005.1', '173618', '36422', '.', '0', '+']
+2026-08-21 16:42:20,581 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWW010000003.1', '371742', '167343', '.', '0', '+']
+2026-08-21 16:42:20,583 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWB010000022.1', '49375', '5178', '.', '0', '-']
+2026-08-21 16:42:20,583 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXP010000001.1', '215491', '11092', '.', '0', '-']
+2026-08-21 16:42:20,583 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXP010000009.1', '48784', '5269', '.', '0', '-']
+2026-08-21 16:42:20,583 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZO01000019.1', '44415', '724', '.', '0', '-']
+2026-08-21 16:42:20,583 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOY010000003.1', '199719', '63434', '.', '0', '-']
+2026-08-21 16:42:20,584 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOY010000004.1', '148384', '15656', '.', '0', '+']
+2026-08-21 16:42:20,584 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOY010000004.1', '98142', '75653', '.', '0', '-']
+2026-08-21 16:42:20,584 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOY010000010.1', '133686', '59855', '.', '0', '+']
+2026-08-21 16:42:20,584 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOY010000019.1', '58724', '38736', '.', '0', '+']
+2026-08-21 16:42:20,584 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOY010000022.1', '50228', '7702', '.', '0', '-']
+2026-08-21 16:42:20,590 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYISN010000011.1', '82942', '60455', '.', '0', '+']
+2026-08-21 16:42:20,590 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYISN010000013.1', '136282', '93939', '.', '0', '+']
+2026-08-21 16:42:20,605 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOGB010000010.1', '157864', '115322', '.', '0', '+']
+2026-08-21 16:42:20,605 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOGB010000012.1', '82958', '60470', '.', '0', '+']
+2026-08-21 16:42:20,605 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOGB010000012.1', '143170', '10237', '.', '0', '-']
+2026-08-21 16:42:20,611 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWY010000002.1', '371317', '166926', '.', '0', '+']
+2026-08-21 16:42:20,612 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWY010000009.1', '48715', '5269', '.', '0', '-']
+2026-08-21 16:42:20,612 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITJ010000011.1', '146659', '14015', '.', '0', '+']
+2026-08-21 16:42:20,612 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITJ010000011.1', '96568', '74081', '.', '0', '-']
+2026-08-21 16:42:20,612 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITJ010000002.1', '147005', '103289', '.', '0', '+']
+2026-08-21 16:42:20,613 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITJ010000005.1', '198088', '60971', '.', '0', '-']
+2026-08-21 16:42:20,614 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFND010000003.1', '215505', '11090', '.', '0', '-']
+2026-08-21 16:42:20,614 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFND010000005.1', '342015', '298575', '.', '0', '+']
+2026-08-21 16:42:20,628 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGPZ010000032.1', '47428', '5180', '.', '0', '-']
+2026-08-21 16:42:20,628 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXN010000002.1', '277605', '73206', '.', '0', '+']
+2026-08-21 16:42:20,628 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXN010000008.1', '48776', '5269', '.', '0', '-']
+2026-08-21 16:42:20,628 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRK010000001.1', '140393', '5593', '.', '0', '+']
+2026-08-21 16:42:20,628 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRK010000005.1', '132548', '88816', '.', '0', '+']
+2026-08-21 16:42:20,628 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRK010000010.1', '115733', '93247', '.', '0', '-']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWT010000007.1', '116928', '74278', '.', '0', '-']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWT010000008.1', '149583', '16669', '.', '0', '+']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWT010000008.1', '99339', '76851', '.', '0', '-']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWT010000009.1', '166394', '31594', '.', '0', '-']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOL010000003.1', '172161', '35876', '.', '0', '+']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOL010000004.1', '148384', '15656', '.', '0', '+']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOL010000004.1', '98142', '75653', '.', '0', '-']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOL010000007.1', '133436', '59605', '.', '0', '+']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOL010000023.1', '58551', '38736', '.', '0', '+']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOL010000025.1', '50228', '7702', '.', '0', '-']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXN01000027.1', '157409', '137368', '.', '0', '+']
+2026-08-21 16:42:20,629 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXN01000061.1', '111194', '88707', '.', '0', '-']
+2026-08-21 16:42:20,630 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXN01000088.1', '167465', '123220', '.', '0', '+']
+2026-08-21 16:42:20,643 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINM010000002.1', '98275', '75787', '.', '0', '-']
+2026-08-21 16:42:20,643 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINM010000003.1', '199374', '63247', '.', '0', '-']
+2026-08-21 16:42:20,643 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINM010000011.1', '130311', '87772', '.', '0', '+']
+2026-08-21 16:42:20,643 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINM010000031.1', '19159', '11545', '.', '0', '+']
+2026-08-21 16:42:20,644 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXA010000003.1', '283997', '261509', '.', '0', '+']
+2026-08-21 16:42:20,644 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXA010000003.1', '344204', '211294', '.', '0', '-']
+2026-08-21 16:42:20,644 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXA010000006.1', '173458', '36262', '.', '0', '+']
+2026-08-21 16:42:20,644 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXA010000002.1', '371325', '166926', '.', '0', '+']
+2026-08-21 16:42:20,645 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXA010000012.1', '48656', '5219', '.', '0', '-']
+2026-08-21 16:42:20,651 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXH010000002.1', '371742', '167343', '.', '0', '+']
+2026-08-21 16:42:20,652 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXH010000002.1', '215481', '11090', '.', '0', '-']
+2026-08-21 16:42:20,652 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXH010000012.1', '149002', '105640', '.', '0', '+']
+2026-08-21 16:42:20,652 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWZ010000002.1', '173686', '40776', '.', '0', '+']
+2026-08-21 16:42:20,652 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWZ010000002.1', '123471', '100983', '.', '0', '-']
+2026-08-21 16:42:20,653 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWZ010000005.1', '215678', '141839', '.', '0', '-']
+2026-08-21 16:42:20,653 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWZ010000006.1', '173356', '36160', '.', '0', '+']
+2026-08-21 16:42:20,653 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRI010000002.1', '98243', '75755', '.', '0', '-']
+2026-08-21 16:42:20,653 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRI010000037.1', '11392', '10358', '.', '0', '+']
+2026-08-21 16:42:20,653 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKQ010000001.1', '180506', '44872', '.', '0', '+']
+2026-08-21 16:42:20,654 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKQ010000010.1', '90077', '67589', '.', '0', '+']
+2026-08-21 16:42:20,654 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKQ010000010.1', '150281', '17349', '.', '0', '-']
+2026-08-21 16:42:20,654 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKQ010000011.1', '157998', '115486', '.', '0', '+']
+2026-08-21 16:42:20,661 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWU010000002.1', '371742', '167343', '.', '0', '+']
+2026-08-21 16:42:20,661 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPB010000003.1', '199719', '63434', '.', '0', '-']
+2026-08-21 16:42:20,661 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPB010000004.1', '148384', '15656', '.', '0', '+']
+2026-08-21 16:42:20,661 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPB010000004.1', '98142', '75653', '.', '0', '-']
+2026-08-21 16:42:20,661 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPB010000010.1', '133809', '59978', '.', '0', '+']
+2026-08-21 16:42:20,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPB010000023.1', '58724', '38736', '.', '0', '+']
+2026-08-21 16:42:20,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPB010000024.1', '50228', '7702', '.', '0', '-']
+2026-08-21 16:42:20,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPI010000001.1', '156582', '134094', '.', '0', '+']
+2026-08-21 16:42:20,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPI010000002.1', '199368', '63241', '.', '0', '-']
+2026-08-21 16:42:20,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPI010000032.1', '19162', '11548', '.', '0', '+']
+2026-08-21 16:42:20,663 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITI010000009.1', '146739', '13948', '.', '0', '+']
+2026-08-21 16:42:20,663 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITI010000009.1', '96518', '74030', '.', '0', '-']
+2026-08-21 16:42:20,671 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVZ010000002.1', '371742', '167343', '.', '0', '+']
+2026-08-21 16:42:20,678 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVY010000002.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,679 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXM010000002.1', '215490', '11090', '.', '0', '-']
+2026-08-21 16:42:20,685 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVW010000001.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,686 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVU010000001.1', '371842', '167443', '.', '0', '+']
+2026-08-21 16:42:20,686 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWY01000011.1', '48387', '5230', '.', '0', '-']
+2026-08-21 16:42:20,687 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWY01000036.1', '45249', '9838', '.', '0', '-']
+2026-08-21 16:42:20,694 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPA010000003.1', '199719', '63434', '.', '0', '-']
+2026-08-21 16:42:20,694 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPA010000004.1', '148384', '15656', '.', '0', '+']
+2026-08-21 16:42:20,694 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPA010000004.1', '98142', '75653', '.', '0', '-']
+2026-08-21 16:42:20,694 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPA010000008.1', '134026', '60195', '.', '0', '+']
+2026-08-21 16:42:20,694 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPA010000024.1', '50228', '7702', '.', '0', '-']
+2026-08-21 16:42:20,695 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITE010000002.1', '173686', '40776', '.', '0', '+']
+2026-08-21 16:42:20,695 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITE010000002.1', '123471', '100983', '.', '0', '-']
+2026-08-21 16:42:20,695 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITE010000003.1', '134261', '60422', '.', '0', '+']
+2026-08-21 16:42:20,695 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITE010000007.1', '142866', '5670', '.', '0', '+']
+2026-08-21 16:42:20,695 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWD010000002.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,695 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWD010000003.1', '48776', '5269', '.', '0', '-']
+2026-08-21 16:42:20,723 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPK010000010.1', '146659', '14015', '.', '0', '+']
+2026-08-21 16:42:20,724 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPK010000010.1', '96568', '74081', '.', '0', '-']
+2026-08-21 16:42:20,724 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVV010000002.1', '371842', '167443', '.', '0', '+']
+2026-08-21 16:42:20,724 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFV010000016.1', '102011', '5010', '.', '0', '-']
+2026-08-21 16:42:20,724 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFV010000005.1', '213416', '12458', '.', '0', '+']
+2026-08-21 16:42:20,725 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFV010000007.1', '88566', '53156', '.', '0', '+']
+2026-08-21 16:42:20,725 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKD010000006.1', '238808', '13965', '.', '0', '+']
+2026-08-21 16:42:20,725 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKD010000006.1', '102778', '80290', '.', '0', '-']
+2026-08-21 16:42:20,725 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKD010000007.1', '200055', '63737', '.', '0', '-']
+2026-08-21 16:42:20,725 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXO010000001.1', '283997', '261509', '.', '0', '+']
+2026-08-21 16:42:20,725 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXO010000001.1', '344204', '211294', '.', '0', '-']
+2026-08-21 16:42:20,726 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXO010000003.1', '115847', '42008', '.', '0', '+']
+2026-08-21 16:42:20,726 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYILS010000003.1', '155942', '133453', '.', '0', '+']
+2026-08-21 16:42:20,726 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYILS010000003.1', '222173', '83202', '.', '0', '-']
+2026-08-21 16:42:20,726 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYILS010000012.1', '47719', '5203', '.', '0', '-']
+2026-08-21 16:42:20,726 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXE010000001.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,726 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXE010000004.1', '342135', '298628', '.', '0', '+']
+2026-08-21 16:42:20,727 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXE010000010.1', '163302', '114869', '.', '0', '+']
+2026-08-21 16:42:20,728 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITA010000018.1', '40519', '18032', '.', '0', '+']
+2026-08-21 16:42:20,728 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWU010000005.1', '82970', '60482', '.', '0', '+']
+2026-08-21 16:42:20,728 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWU010000005.1', '143177', '10267', '.', '0', '-']
+2026-08-21 16:42:20,735 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINP010000003.1', '159185', '136697', '.', '0', '+']
+2026-08-21 16:42:20,735 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINP010000003.1', '219253', '874', '.', '0', '-']
+2026-08-21 16:42:20,735 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINP010000004.1', '166526', '30399', '.', '0', '+']
+2026-08-21 16:42:20,735 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINP010000011.1', '47570', '5204', '.', '0', '-']
+2026-08-21 16:42:20,735 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINP010000030.1', '19159', '11545', '.', '0', '+']
+2026-08-21 16:42:20,736 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWE010000002.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,736 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVS010000002.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,737 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFNE010000001.1', '212783', '36640', '.', '0', '-']
+2026-08-21 16:42:20,737 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFNE010000023.1', '66757', '22585', '.', '0', '+']
+2026-08-21 16:42:20,737 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXG01000007.1', '50668', '8129', '.', '0', '-']
+2026-08-21 16:42:20,737 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXG01000018.1', '46289', '38675', '.', '0', '-']
+2026-08-21 16:42:20,738 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXG01000022.1', '167045', '30918', '.', '0', '+']
+2026-08-21 16:42:20,738 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXG01000045.1', '159217', '136729', '.', '0', '+']
+2026-08-21 16:42:20,738 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXG01000045.1', '219285', '924', '.', '0', '-']
+2026-08-21 16:42:20,739 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWC010000019.1', '49375', '5178', '.', '0', '-']
+2026-08-21 16:42:20,739 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWV010000011.1', '131283', '8856', '.', '0', '+']
+2026-08-21 16:42:20,740 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWV010000020.1', '49480', '5308', '.', '0', '-']
+2026-08-21 16:42:20,747 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWZ010000026.1', '66803', '22599', '.', '0', '+']
+2026-08-21 16:42:20,747 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWX010000002.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,748 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUINR010000002.1', '95830', '73342', '.', '0', '-']
+2026-08-21 16:42:20,748 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUINR010000007.1', '166709', '31896', '.', '0', '-']
+2026-08-21 16:42:20,748 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUINR010000009.1', '48708', '5178', '.', '0', '-']
+2026-08-21 16:42:20,749 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIUP010000019.1', '40874', '18387', '.', '0', '+']
+2026-08-21 16:42:20,749 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIUP010000003.1', '172980', '129091', '.', '0', '-']
+2026-08-21 16:42:20,749 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIUP010000005.1', '155818', '18744', '.', '0', '-']
+2026-08-21 16:42:20,749 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWH010000002.1', '173686', '40776', '.', '0', '+']
+2026-08-21 16:42:20,749 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWH010000002.1', '123471', '100983', '.', '0', '-']
+2026-08-21 16:42:20,749 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWH010000005.1', '215678', '141839', '.', '0', '-']
+2026-08-21 16:42:20,749 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWH010000006.1', '200986', '63790', '.', '0', '-']
+2026-08-21 16:42:20,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIMZ010000012.1', '53429', '30942', '.', '0', '-']
+2026-08-21 16:42:20,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIMZ010000003.1', '148380', '13588', '.', '0', '+']
+2026-08-21 16:42:20,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIMZ010000041.1', '5530', '4496', '.', '0', '+']
+2026-08-21 16:42:20,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOP010000003.1', '172161', '35876', '.', '0', '+']
+2026-08-21 16:42:20,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOP010000004.1', '148384', '15656', '.', '0', '+']
+2026-08-21 16:42:20,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOP010000004.1', '98142', '75653', '.', '0', '-']
+2026-08-21 16:42:20,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOP010000009.1', '96381', '22550', '.', '0', '-']
+2026-08-21 16:42:20,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOP010000024.1', '39172', '19184', '.', '0', '-']
+2026-08-21 16:42:20,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOP010000026.1', '66268', '23742', '.', '0', '+']
+2026-08-21 16:42:20,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVR010000002.1', '215489', '11090', '.', '0', '-']
+2026-08-21 16:42:20,751 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWY010000002.1', '371842', '167443', '.', '0', '+']
+2026-08-21 16:42:20,752 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAWXXF010000004.1', '103528', '68128', '.', '0', '-']
+2026-08-21 16:42:20,752 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXD010000002.1', '371325', '166926', '.', '0', '+']
+2026-08-21 16:42:20,752 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXL010000004.1', '278022', '73623', '.', '0', '+']
+2026-08-21 16:42:20,752 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXL010000005.1', '213018', '138953', '.', '0', '-']
+2026-08-21 16:42:20,753 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMU010000001.1', '147072', '10986', '.', '0', '-']
+2026-08-21 16:42:20,753 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMU010000011.1', '108532', '73114', '.', '0', '-']
+2026-08-21 16:42:20,753 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMU010000024.1', '57091', '49479', '.', '0', '-']
+2026-08-21 16:42:20,753 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMU010000008.1', '97170', '74682', '.', '0', '-']
+2026-08-21 16:42:20,754 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFY010000020.1', '66682', '22510', '.', '0', '+']
+2026-08-21 16:42:20,762 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXI010000003.1', '213024', '138959', '.', '0', '-']
+2026-08-21 16:42:20,768 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINY010000003.1', '234098', '15719', '.', '0', '+']
+2026-08-21 16:42:20,768 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINY010000003.1', '98275', '75787', '.', '0', '-']
+2026-08-21 16:42:20,769 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINY010000004.1', '166524', '30397', '.', '0', '+']
+2026-08-21 16:42:20,769 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINY010000031.1', '45490', '37876', '.', '0', '-']
+2026-08-21 16:42:20,769 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOC010000002.1', '159185', '136697', '.', '0', '+']
+2026-08-21 16:42:20,769 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOC010000002.1', '219253', '874', '.', '0', '-']
+2026-08-21 16:42:20,769 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOC010000003.1', '199374', '63247', '.', '0', '-']
+2026-08-21 16:42:20,769 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOC010000030.1', '19159', '11545', '.', '0', '+']
+2026-08-21 16:42:20,775 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAWXXH010000001.1', '95731', '60331', '.', '0', '-']
+2026-08-21 16:42:20,776 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMZ010000012.1', '165262', '123274', '.', '0', '+']
+2026-08-21 16:42:20,776 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMZ010000014.1', '83039', '60553', '.', '0', '+']
+2026-08-21 16:42:20,777 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPO010000001.1', '156582', '134094', '.', '0', '+']
+2026-08-21 16:42:20,777 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPO010000002.1', '199368', '63241', '.', '0', '-']
+2026-08-21 16:42:20,777 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPO010000032.1', '19162', '11548', '.', '0', '+']
+2026-08-21 16:42:20,777 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-21 16:42:20,780 - INFO - Summarize_results_module_improved.py - Retrieving the blastx results of the targets, if entrez direct (eutils) is installed, also check NCBI annotation...
+2026-08-21 16:42:20,780 - INFO - Summarize_results_module_improved.py - running handle_blasts_and_efetch function to find highest scoring blast hits and determine what they are or run seqkit locate to generate bed files. 
+2026-08-21 16:42:21,848 - INFO - Summarize_results_module_improved.py - Printing results to outfile. The results summary files 'Results.txt' & 'Results.html' is found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes.
+2026-08-21 16:42:21,848 - INFO - Summarize_results_module_improved.py - Writing results to the results file Results.txt in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr
+2026-08-21 16:42:21,850 - INFO - Summarize_results_module_improved.py - Done!
+ Generating html...
+2026-08-21 16:42:21,860 - INFO - Summarize_results_module_improved.py - Retrieving Primers and obtaining amplicon length...
+2026-08-21 16:42:21,862 - INFO - Summarize_results_module_improved.py - Assessing the in silico PCR results and determining Specificity and Sensitivity...
+2026-08-21 16:42:21,862 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-21 16:42:21,865 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-21 16:42:21,865 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-21 16:42:21,866 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP142005.2', '1797706', '953285', '.', '0', '+']
+2026-08-21 16:42:21,866 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066963.1', '4379943', '3552840', '.', '0', '+']
+2026-08-21 16:42:21,866 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066923.1', '1840503', '1019252', '.', '0', '+']
+2026-08-21 16:42:21,866 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP178344.1', '4470418', '3658362', '.', '0', '+']
+2026-08-21 16:42:21,866 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066958.1', '4269016', '3299111', '.', '0', '-']
+2026-08-21 16:42:21,867 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP168120.1', '1774577', '953282', '.', '0', '+']
+2026-08-21 16:42:21,867 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CM002635.1', '1769821', '946686', '.', '0', '+']
+2026-08-21 16:42:22,053 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066919.1', '4595515', '3671931', '.', '0', '-']
+2026-08-21 16:42:22,071 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAHBQP010000002.1', '1532049', '204312', '.', '0', '+']
+2026-08-21 16:42:22,107 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CM002636.1', '1181390', '223987', '.', '0', '+']
+2026-08-21 16:42:22,138 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-21 16:42:22,138 - INFO - Summarize_results_module_improved.py - Retrieving the blastx results of the targets, if entrez direct (eutils) is installed, also check NCBI annotation...
+2026-08-21 16:42:22,138 - INFO - Summarize_results_module_improved.py - running handle_blasts_and_efetch function to find highest scoring blast hits and determine what they are or run seqkit locate to generate bed files. 
+2026-08-21 16:42:23,200 - INFO - Summarize_results_module_improved.py - Printing results to outfile. The results summary files 'Results.txt' & 'Results.html' is found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes.
+2026-08-21 16:42:23,200 - INFO - Summarize_results_module_improved.py - Writing results to the results file Results.txt in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr
+2026-08-21 16:42:23,202 - INFO - Summarize_results_module_improved.py - Done!
+ Generating html...
+2026-08-21 16:42:23,213 - INFO - Summarize_results_module_improved.py - Retrieving Primers and obtaining amplicon length...
+2026-08-21 16:42:23,214 - INFO - Summarize_results_module_improved.py - Assessing the in silico PCR results and determining Specificity and Sensitivity...
+2026-08-21 16:42:23,215 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-21 16:42:23,228 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-21 16:42:23,228 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-21 16:42:23,559 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVX010000009.1', '142023', '112713', '.', '0', '-']
+2026-08-21 16:42:23,574 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIMP010000007.1', '122182', '92872', '.', '0', '+']
+2026-08-21 16:42:23,575 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWI010000007.1', '104130', '93113', '.', '0', '-']
+2026-08-21 16:42:23,575 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWI010000019.1', '21562', '11460', '.', '0', '-']
+2026-08-21 16:42:23,575 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAWXXG010000063.1', '14508', '7830', '.', '0', '-']
+2026-08-21 16:42:23,575 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZR01000001.1', '355032', '156401', '.', '0', '+']
+2026-08-21 16:42:23,576 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZR01000002.1', '489050', '248780', '.', '0', '-']
+2026-08-21 16:42:23,576 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZR01000004.1', '67025', '14873', '.', '0', '-']
+2026-08-21 16:42:23,576 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZR01000006.1', '204338', '195585', '.', '0', '+']
+2026-08-21 16:42:23,582 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZP01000011.1', '88304', '58994', '.', '0', '-']
+2026-08-21 16:42:23,582 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZQ01000001.1', '204164', '96659', '.', '0', '+']
+2026-08-21 16:42:23,582 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZQ01000012.1', '76057', '10856', '.', '0', '-']
+2026-08-21 16:42:23,582 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZQ01000002.1', '259468', '123525', '.', '0', '-']
+2026-08-21 16:42:23,604 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVT010000008.1', '122182', '92872', '.', '0', '+']
+2026-08-21 16:42:23,611 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAHBQT010000001.1', '56427', '22553', '.', '0', '-']
+2026-08-21 16:42:23,625 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWV01000019.1', '67245', '14997', '.', '0', '-']
+2026-08-21 16:42:23,626 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWV01000033.1', '231325', '50994', '.', '0', '+']
+2026-08-21 16:42:23,626 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWV01000058.1', '50300', '40198', '.', '0', '+']
+2026-08-21 16:42:23,626 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXF010000008.1', '142023', '112713', '.', '0', '-']
+2026-08-21 16:42:23,634 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIQU010000006.1', '167880', '157772', '.', '0', '+']
+2026-08-21 16:42:23,647 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMV010000015.1', '65671', '7700', '.', '0', '+']
+2026-08-21 16:42:23,647 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMV010000018.1', '96899', '86797', '.', '0', '+']
+2026-08-21 16:42:23,647 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMV010000003.1', '230727', '50733', '.', '0', '+']
+2026-08-21 16:42:23,647 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRQ010000026.1', '15630', '5528', '.', '0', '-']
+2026-08-21 16:42:23,648 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWZ01000010.1', '121446', '13933', '.', '0', '-']
+2026-08-21 16:42:23,648 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRT010000008.1', '55936', '45828', '.', '0', '+']
+2026-08-21 16:42:23,654 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXF01000019.1', '15824', '5722', '.', '0', '-']
+2026-08-21 16:42:23,654 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWV010000007.1', '142052', '112742', '.', '0', '-']
+2026-08-21 16:42:23,661 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWW01000032.1', '122248', '92938', '.', '0', '+']
+2026-08-21 16:42:23,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGQK010000001.1', '181703', '93952', '.', '0', '+']
+2026-08-21 16:42:23,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGQK010000002.1', '209580', '26185', '.', '0', '-']
+2026-08-21 16:42:23,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGQK010000009.1', '57111', '47003', '.', '0', '+']
+2026-08-21 16:42:23,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGQK010000016.1', '25472', '16861', '.', '0', '+']
+2026-08-21 16:42:23,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWA010000007.1', '142030', '112720', '.', '0', '-']
+2026-08-21 16:42:23,662 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXB010000008.1', '142030', '112720', '.', '0', '-']
+2026-08-21 16:42:23,667 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAHBQP010000002.1', '1101501', '910876', '.', '0', '-']
+2026-08-21 16:42:23,667 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXG010000009.1', '122182', '92872', '.', '0', '+']
+2026-08-21 16:42:23,667 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWF010000006.1', '103942', '92925', '.', '0', '-']
+2026-08-21 16:42:23,668 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWF010000019.1', '76793', '66691', '.', '0', '+']
+2026-08-21 16:42:23,668 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWW010000010.1', '142052', '112742', '.', '0', '-']
+2026-08-21 16:42:23,668 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWB010000001.1', '292521', '185097', '.', '0', '+']
+2026-08-21 16:42:23,668 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWB010000003.1', '246674', '44584', '.', '0', '-']
+2026-08-21 16:42:23,668 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWB010000004.1', '75806', '10790', '.', '0', '-']
+2026-08-21 16:42:23,668 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXP010000030.1', '47237', '17927', '.', '0', '-']
+2026-08-21 16:42:23,668 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_QUZO01000011.1', '122216', '92906', '.', '0', '+']
+2026-08-21 16:42:23,668 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOY010000007.1', '82853', '44658', '.', '0', '-']
+2026-08-21 16:42:23,668 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOY010000025.1', '15630', '5528', '.', '0', '-']
+2026-08-21 16:42:23,674 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYISN010000002.1', '95160', '86548', '.', '0', '-']
+2026-08-21 16:42:23,674 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYISN010000007.1', '63562', '53457', '.', '0', '+']
+2026-08-21 16:42:23,674 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYISN010000008.1', '45217', '32515', '.', '0', '+']
+2026-08-21 16:42:23,696 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWY010000006.1', '122182', '92872', '.', '0', '+']
+2026-08-21 16:42:23,696 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITJ010000001.1', '315545', '206332', '.', '0', '+']
+2026-08-21 16:42:23,696 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITJ010000002.1', '169853', '116637', '.', '0', '-']
+2026-08-21 16:42:23,696 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITJ010000026.1', '68135', '58033', '.', '0', '+']
+2026-08-21 16:42:23,709 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGPZ010000002.1', '62379', '53737', '.', '0', '-']
+2026-08-21 16:42:23,710 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXN010000011.1', '122198', '92888', '.', '0', '+']
+2026-08-21 16:42:23,710 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRK010000002.1', '203765', '193657', '.', '0', '-']
+2026-08-21 16:42:23,710 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWT010000002.1', '181908', '94179', '.', '0', '+']
+2026-08-21 16:42:23,710 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWT010000011.1', '65663', '55554', '.', '0', '+']
+2026-08-21 16:42:23,710 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWT010000018.1', '102236', '93624', '.', '0', '+']
+2026-08-21 16:42:23,710 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOL010000020.1', '40468', '2273', '.', '0', '+']
+2026-08-21 16:42:23,710 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOL010000028.1', '62054', '51952', '.', '0', '+']
+2026-08-21 16:42:23,710 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXN01000023.1', '113150', '103048', '.', '0', '-']
+2026-08-21 16:42:23,710 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXN01000100.1', '64143', '55523', '.', '0', '-']
+2026-08-21 16:42:23,724 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINM010000027.1', '62050', '51948', '.', '0', '+']
+2026-08-21 16:42:23,725 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXA010000011.1', '138464', '127447', '.', '0', '+']
+2026-08-21 16:42:23,725 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXA010000019.1', '21339', '11237', '.', '0', '-']
+2026-08-21 16:42:23,725 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXA010000007.1', '122182', '92872', '.', '0', '+']
+2026-08-21 16:42:23,732 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFXH010000009.1', '122182', '92872', '.', '0', '+']
+2026-08-21 16:42:23,733 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXH010000008.1', '141957', '112647', '.', '0', '-']
+2026-08-21 16:42:23,733 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWZ010000010.1', '13979', '2962', '.', '0', '-']
+2026-08-21 16:42:23,733 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWZ010000021.1', '76793', '66691', '.', '0', '+']
+2026-08-21 16:42:23,733 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRI010000025.1', '15630', '5528', '.', '0', '-']
+2026-08-21 16:42:23,733 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKQ010000004.1', '272456', '93853', '.', '0', '+']
+2026-08-21 16:42:23,733 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKQ010000013.1', '110655', '100553', '.', '0', '-']
+2026-08-21 16:42:23,739 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWU010000010.1', '141985', '112675', '.', '0', '-']
+2026-08-21 16:42:23,739 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPB010000008.1', '82904', '44709', '.', '0', '-']
+2026-08-21 16:42:23,739 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPB010000027.1', '62054', '51952', '.', '0', '+']
+2026-08-21 16:42:23,739 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPI010000028.1', '62050', '51948', '.', '0', '+']
+2026-08-21 16:42:23,739 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITI010000001.1', '559790', '376337', '.', '0', '+']
+2026-08-21 16:42:23,739 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITI010000029.1', '58942', '48840', '.', '0', '+']
+2026-08-21 16:42:23,745 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVZ010000009.1', '142023', '112713', '.', '0', '-']
+2026-08-21 16:42:23,753 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVY010000010.1', '142030', '112720', '.', '0', '-']
+2026-08-21 16:42:23,753 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXM010000006.1', '142002', '112692', '.', '0', '-']
+2026-08-21 16:42:23,760 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVW010000010.1', '142023', '112713', '.', '0', '-']
+2026-08-21 16:42:23,760 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVU010000009.1', '142023', '112713', '.', '0', '-']
+2026-08-21 16:42:23,760 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWY01000017.1', '437783', '302504', '.', '0', '+']
+2026-08-21 16:42:23,760 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWY01000027.1', '278036', '269427', '.', '0', '+']
+2026-08-21 16:42:23,760 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRWY01000039.1', '165769', '10285', '.', '0', '+']
+2026-08-21 16:42:23,767 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPA010000001.1', '82694', '44499', '.', '0', '-']
+2026-08-21 16:42:23,767 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPA010000027.1', '15696', '5594', '.', '0', '-']
+2026-08-21 16:42:23,767 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITE010000011.1', '104295', '93278', '.', '0', '-']
+2026-08-21 16:42:23,767 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITE010000022.1', '76793', '66691', '.', '0', '+']
+2026-08-21 16:42:23,768 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWD010000009.1', '142030', '112720', '.', '0', '-']
+2026-08-21 16:42:23,793 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIPK010000035.1', '58929', '48827', '.', '0', '+']
+2026-08-21 16:42:23,793 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVV010000009.1', '122182', '92872', '.', '0', '+']
+2026-08-21 16:42:23,793 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFV010000002.1', '172375', '62303', '.', '0', '+']
+2026-08-21 16:42:23,793 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFV010000003.1', '92445', '83829', '.', '0', '-']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKD010000024.1', '22312', '11294', '.', '0', '-']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYIKD010000025.1', '55277', '45175', '.', '0', '+']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXO010000022.1', '15630', '5528', '.', '0', '-']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXO010000028.1', '14143', '3126', '.', '0', '-']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYILS010000001.1', '231250', '55926', '.', '0', '+']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYILS010000005.1', '188682', '81572', '.', '0', '-']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYILS010000033.1', '58192', '48090', '.', '0', '+']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXE010000006.1', '122170', '92860', '.', '0', '+']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITA010000001.1', '253788', '73939', '.', '0', '+']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITA010000003.1', '18169', '7293', '.', '0', '+']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITA010000028.1', '15629', '5528', '.', '0', '-']
+2026-08-21 16:42:23,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWU010000027.1', '57645', '46628', '.', '0', '+']
+2026-08-21 16:42:23,795 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWU010000036.1', '15630', '5528', '.', '0', '-']
+2026-08-21 16:42:23,802 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINP010000027.1', '62050', '51948', '.', '0', '+']
+2026-08-21 16:42:23,802 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWE010000011.1', '122182', '92872', '.', '0', '+']
+2026-08-21 16:42:23,802 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVS010000010.1', '142030', '112720', '.', '0', '-']
+2026-08-21 16:42:23,802 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFNE010000001.1', '153105', '48542', '.', '0', '+']
+2026-08-21 16:42:23,802 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFNE010000002.1', '292450', '185042', '.', '0', '+']
+2026-08-21 16:42:23,802 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFNE010000003.1', '257061', '192044', '.', '0', '+']
+2026-08-21 16:42:23,802 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_RRXG01000064.1', '16102', '6000', '.', '0', '-']
+2026-08-21 16:42:23,802 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWC010000001.1', '619721', '512297', '.', '0', '+']
+2026-08-21 16:42:23,810 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWZ010000002.1', '212962', '11156', '.', '0', '-']
+2026-08-21 16:42:23,810 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWZ010000003.1', '257381', '192365', '.', '0', '+']
+2026-08-21 16:42:23,810 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGWX010000006.1', '142051', '112741', '.', '0', '-']
+2026-08-21 16:42:23,810 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUINR010000026.1', '64876', '54768', '.', '0', '+']
+2026-08-21 16:42:23,810 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUINR010000051.1', '25451', '16847', '.', '0', '+']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIUP010000029.1', '15774', '5672', '.', '0', '-']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIUP010000003.1', '159632', '106244', '.', '0', '+']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWH010000007.1', '103756', '92739', '.', '0', '-']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWH010000019.1', '21339', '11237', '.', '0', '-']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIMZ010000004.1', '120949', '110841', '.', '0', '-']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAUIMZ010000059.1', '11826', '3198', '.', '0', '-']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOP010000021.1', '40468', '2273', '.', '0', '+']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOP010000030.1', '15630', '5528', '.', '0', '-']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFVR010000006.1', '142030', '112720', '.', '0', '-']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBEFWY010000009.1', '142009', '112699', '.', '0', '-']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAWXXF010000063.1', '11130', '4452', '.', '0', '+']
+2026-08-21 16:42:23,811 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXD010000006.1', '142030', '112720', '.', '0', '-']
+2026-08-21 16:42:23,812 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXL010000006.1', '122182', '92872', '.', '0', '+']
+2026-08-21 16:42:23,812 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMU010000001.1', '285107', '63267', '.', '0', '+']
+2026-08-21 16:42:23,812 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFY010000001.1', '304790', '200234', '.', '0', '-']
+2026-08-21 16:42:23,812 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFY010000002.1', '310614', '203101', '.', '0', '-']
+2026-08-21 16:42:23,812 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JBGOFY010000004.1', '181553', '45610', '.', '0', '+']
+2026-08-21 16:42:23,819 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXI010000007.1', '142030', '112720', '.', '0', '-']
+2026-08-21 16:42:23,819 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAYGXI010000008.1', '116402', '93749', '.', '0', '-']
+2026-08-21 16:42:23,826 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINY010000026.1', '62050', '51948', '.', '0', '+']
+2026-08-21 16:42:23,826 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOC010000028.1', '62050', '51948', '.', '0', '+']
+2026-08-21 16:42:23,834 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAWXXH010000001.1', '175569', '2904', '.', '0', '-']
+2026-08-21 16:42:23,834 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAWXXH010000067.1', '11099', '4421', '.', '0', '+']
+2026-08-21 16:42:23,834 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAJFMZ010000013.1', '114416', '104314', '.', '0', '-']
+2026-08-21 16:42:23,834 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPO010000028.1', '62050', '51948', '.', '0', '+']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067006.1', '3871943', '3594452', '.', '0', '-']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP142005.2', '3941152', '3662590', '.', '0', '-']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066997.1', '3956286', '3671415', '.', '0', '-']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066963.1', '1489996', '1215180', '.', '0', '-']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066984.1', '1114997', '831863', '.', '0', '+']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066982.1', '1313758', '1030631', '.', '0', '+']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066919.1', '3356131', '3071001', '.', '0', '+']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP178344.1', '1554138', '1271191', '.', '0', '-']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066999.1', '3912184', '3629022', '.', '0', '-']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_JAHBQP010000002.1', '1619931', '1364209', '.', '0', '+']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066990.1', '1469020', '1185365', '.', '0', '+']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066988.1', '1460472', '1176818', '.', '0', '+']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066958.1', '1389063', '1108226', '.', '0', '+']
+2026-08-21 16:42:23,839 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066983.1', '1313835', '1030673', '.', '0', '+']
+2026-08-21 16:42:23,840 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066987.1', '3797977', '3514321', '.', '0', '-']
+2026-08-21 16:42:23,840 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITI010000001.1', '651354', '376337', '.', '0', '+']
+2026-08-21 16:42:23,840 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067000.1', '696033', '412905', '.', '0', '-']
+2026-08-21 16:42:23,840 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066981.1', '3900842', '3617702', '.', '0', '-']
+2026-08-21 16:42:23,842 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066928.1', '1306598', '1009919', '.', '0', '+']
+2026-08-21 16:42:23,842 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066985.1', '1313738', '1030611', '.', '0', '+']
+2026-08-21 16:42:23,843 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-21 16:42:23,844 - INFO - Summarize_results_module_improved.py - Retrieving the blastx results of the targets, if entrez direct (eutils) is installed, also check NCBI annotation...
+2026-08-21 16:42:23,844 - INFO - Summarize_results_module_improved.py - running handle_blasts_and_efetch function to find highest scoring blast hits and determine what they are or run seqkit locate to generate bed files. 
+2026-08-21 16:42:24,849 - INFO - Summarize_results_module_improved.py - Printing results to outfile. The results summary files 'Results.txt' & 'Results.html' is found in /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes.
+2026-08-21 16:42:24,849 - INFO - Summarize_results_module_improved.py - Writing results to the results file Results.txt in /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr
+2026-08-21 16:42:24,851 - INFO - Summarize_results_module_improved.py - Done!
+ Generating html...

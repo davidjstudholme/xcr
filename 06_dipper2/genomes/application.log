@@ -57,3 +57,283 @@
 2026-08-09 07:41:51,539 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
 2026-08-09 07:41:51,788 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
 2026-08-09 07:41:51,905 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-09 08:49:28,159 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-09 08:49:30,452 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-09 08:49:31,949 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-20 11:46:37,062 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-20 11:46:37,895 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-20 11:46:38,396 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-20 12:04:32,552 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-20 12:04:33,342 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-20 12:04:33,877 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-20 13:22:24,086 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-20 13:22:24,967 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-20 13:22:25,564 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 13:30:20,535 - ERROR - target_move_module_optimized.py - Make sure that there is only one assembly per accession. Please delete the other assemblies and only keep the highest quality one.
+2026-08-21 13:30:45,761 - ERROR - target_move_module_optimized.py - Make sure that there is only one assembly per accession. Please delete the other assemblies and only keep the highest quality one.
+2026-08-21 13:38:28,358 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 13:38:28,382 - WARNING - target_move_module_optimized.py - md5sum.txt is not a fasta file. Skipping.
+2026-08-21 13:38:28,423 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 13:38:28,516 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 13:38:28,560 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 13:38:28,632 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 13:38:28,670 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 13:38:28,736 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 13:38:28,736 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 13:46:42,419 - WARNING - target_move_module_optimized.py - GCF_003410225* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,424 - WARNING - target_move_module_optimized.py - GCF_035012945* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,429 - WARNING - target_move_module_optimized.py - GCF_035012925* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,434 - WARNING - target_move_module_optimized.py - GCA_035060555* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,439 - WARNING - target_move_module_optimized.py - GCF_035011325* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,443 - WARNING - target_move_module_optimized.py - GCF_003410095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,448 - WARNING - target_move_module_optimized.py - GCF_035011585* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,453 - WARNING - target_move_module_optimized.py - GCF_020008105* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,458 - WARNING - target_move_module_optimized.py - GCF_028750115* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,463 - WARNING - target_move_module_optimized.py - GCF_028750095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,469 - WARNING - target_move_module_optimized.py - GCF_028750275* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,474 - WARNING - target_move_module_optimized.py - GCF_028750055* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,594 - WARNING - target_move_module_optimized.py - GCF_051295315* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,599 - WARNING - target_move_module_optimized.py - GCF_033845265* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,604 - WARNING - target_move_module_optimized.py - GCF_033845235* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,608 - WARNING - target_move_module_optimized.py - GCF_033845225* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,613 - WARNING - target_move_module_optimized.py - GCF_028750135* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,619 - WARNING - target_move_module_optimized.py - GCF_035012845* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,623 - WARNING - target_move_module_optimized.py - GCF_047458595* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,629 - WARNING - target_move_module_optimized.py - GCF_028749625* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,634 - WARNING - target_move_module_optimized.py - GCF_041520805* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,639 - WARNING - target_move_module_optimized.py - GCF_028750335* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,644 - WARNING - target_move_module_optimized.py - GCF_028750075* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,650 - WARNING - target_move_module_optimized.py - GCF_020813315* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,655 - WARNING - target_move_module_optimized.py - GCF_020813315* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,660 - WARNING - target_move_module_optimized.py - GCF_020813315* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,666 - WARNING - target_move_module_optimized.py - GCF_040195275* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,671 - WARNING - target_move_module_optimized.py - GCF_040195195* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,676 - WARNING - target_move_module_optimized.py - GCF_040195135* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,681 - WARNING - target_move_module_optimized.py - GCF_040195335* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,687 - WARNING - target_move_module_optimized.py - GCF_040195245* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,692 - WARNING - target_move_module_optimized.py - GCF_047458535* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,697 - WARNING - target_move_module_optimized.py - GCF_040195315* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,702 - WARNING - target_move_module_optimized.py - GCF_040195295* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,707 - WARNING - target_move_module_optimized.py - GCF_040195235* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,713 - WARNING - target_move_module_optimized.py - GCF_040195155* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,718 - WARNING - target_move_module_optimized.py - GCF_040195075* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,723 - WARNING - target_move_module_optimized.py - GCF_040194495* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,728 - WARNING - target_move_module_optimized.py - GCF_035011565* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,734 - WARNING - target_move_module_optimized.py - GCF_003410175* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,739 - WARNING - target_move_module_optimized.py - GCA_035023345* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,744 - WARNING - target_move_module_optimized.py - GCF_000590315* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,749 - WARNING - target_move_module_optimized.py - GCF_040195015* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,754 - WARNING - target_move_module_optimized.py - GCF_028749605* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,760 - WARNING - target_move_module_optimized.py - GCF_040194855* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,765 - WARNING - target_move_module_optimized.py - GCF_040194835* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,771 - WARNING - target_move_module_optimized.py - GCF_040194835* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,776 - WARNING - target_move_module_optimized.py - GCF_040194775* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,781 - WARNING - target_move_module_optimized.py - GCF_040194735* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,787 - WARNING - target_move_module_optimized.py - GCF_040194575* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,792 - WARNING - target_move_module_optimized.py - GCF_035011785* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,797 - WARNING - target_move_module_optimized.py - GCF_035011645* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,802 - WARNING - target_move_module_optimized.py - GCF_003410215* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,807 - WARNING - target_move_module_optimized.py - GCF_035011665* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,812 - WARNING - target_move_module_optimized.py - GCF_035011605* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,818 - WARNING - target_move_module_optimized.py - GCF_035011545* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,823 - WARNING - target_move_module_optimized.py - GCF_035011365* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,828 - WARNING - target_move_module_optimized.py - GCF_035011625* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,833 - WARNING - target_move_module_optimized.py - GCF_020812975* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,839 - WARNING - target_move_module_optimized.py - GCF_035011805* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,844 - WARNING - target_move_module_optimized.py - GCF_040195095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,849 - WARNING - target_move_module_optimized.py - GCF_035011745* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,854 - WARNING - target_move_module_optimized.py - GCF_035011685* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,860 - WARNING - target_move_module_optimized.py - GCF_035011525* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,865 - WARNING - target_move_module_optimized.py - GCF_035011505* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,870 - WARNING - target_move_module_optimized.py - GCF_035011285* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:46:42,908 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 13:46:42,929 - WARNING - target_move_module_optimized.py - md5sum.txt is not a fasta file. Skipping.
+2026-08-21 13:46:42,965 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 13:46:43,042 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 13:46:43,082 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 13:46:43,149 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 13:46:43,185 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 13:46:43,239 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 13:46:43,239 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 13:57:42,344 - WARNING - target_move_module_optimized.py - GCF_003410225* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,347 - WARNING - target_move_module_optimized.py - GCF_035012945* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,352 - WARNING - target_move_module_optimized.py - GCF_035012925* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,357 - WARNING - target_move_module_optimized.py - GCA_035060555* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,362 - WARNING - target_move_module_optimized.py - GCF_035011325* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,367 - WARNING - target_move_module_optimized.py - GCF_003410095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,372 - WARNING - target_move_module_optimized.py - GCF_035011585* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,377 - WARNING - target_move_module_optimized.py - GCF_020008105* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,382 - WARNING - target_move_module_optimized.py - GCF_028750115* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,387 - WARNING - target_move_module_optimized.py - GCF_028750095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,392 - WARNING - target_move_module_optimized.py - GCF_028750275* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:42,398 - WARNING - target_move_module_optimized.py - GCF_028750055* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 13:57:43,066 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 13:57:43,087 - WARNING - target_move_module_optimized.py - md5sum.txt is not a fasta file. Skipping.
+2026-08-21 13:57:43,122 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 13:57:43,199 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 13:57:43,240 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 13:57:43,307 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 13:57:43,344 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 13:57:43,400 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 13:57:43,400 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 13:57:43,441 - WARNING - target_move_module_optimized.py - assm_accs.xci-narrow.txt is not a fasta file. Skipping.
+2026-08-21 14:12:30,160 - WARNING - target_move_module_optimized.py - GCF_035012945* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,165 - WARNING - target_move_module_optimized.py - GCF_035012925* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,170 - WARNING - target_move_module_optimized.py - GCA_035060555* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,174 - WARNING - target_move_module_optimized.py - GCF_035011325* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,179 - WARNING - target_move_module_optimized.py - GCF_003410095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,184 - WARNING - target_move_module_optimized.py - GCF_035011585* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,189 - WARNING - target_move_module_optimized.py - GCF_020008105* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,194 - WARNING - target_move_module_optimized.py - GCF_028750115* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,199 - WARNING - target_move_module_optimized.py - GCF_028750095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,204 - WARNING - target_move_module_optimized.py - GCF_028750275* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,209 - WARNING - target_move_module_optimized.py - GCF_028750055* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:12:30,966 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 14:12:31,023 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 14:12:31,100 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 14:12:31,140 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 14:12:31,207 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 14:12:31,243 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 14:12:31,299 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 14:12:31,299 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 14:12:31,340 - WARNING - target_move_module_optimized.py - assm_accs.xci-narrow.txt is not a fasta file. Skipping.
+2026-08-21 14:18:38,086 - WARNING - target_move_module_optimized.py - GCF_003410225* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,091 - WARNING - target_move_module_optimized.py - GCF_035012945* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,096 - WARNING - target_move_module_optimized.py - GCF_035012925* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,102 - WARNING - target_move_module_optimized.py - GCA_035060555* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,106 - WARNING - target_move_module_optimized.py - GCF_035011325* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,111 - WARNING - target_move_module_optimized.py - GCF_003410095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,117 - WARNING - target_move_module_optimized.py - GCF_035011585* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,121 - WARNING - target_move_module_optimized.py - GCF_020008105* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,127 - WARNING - target_move_module_optimized.py - GCF_028750115* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,132 - WARNING - target_move_module_optimized.py - GCF_028750095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,138 - WARNING - target_move_module_optimized.py - GCF_028750275* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,143 - WARNING - target_move_module_optimized.py - GCF_028750055* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:18:38,883 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 14:18:38,939 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 14:18:39,014 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 14:18:39,054 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 14:18:39,120 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 14:18:39,156 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 14:18:39,210 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 14:18:39,210 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 14:18:39,251 - WARNING - target_move_module_optimized.py - assm_accs.xci-narrow.txt is not a fasta file. Skipping.
+2026-08-21 14:36:01,830 - WARNING - target_move_module_optimized.py - GCA_035060555* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:01,857 - WARNING - target_move_module_optimized.py - GCF_003410095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:01,901 - WARNING - target_move_module_optimized.py - GCF_003410225* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:01,906 - WARNING - target_move_module_optimized.py - GCF_020008105* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:01,981 - WARNING - target_move_module_optimized.py - GCF_028750055* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:01,997 - WARNING - target_move_module_optimized.py - GCF_028750095* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:02,002 - WARNING - target_move_module_optimized.py - GCF_028750115* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:02,019 - WARNING - target_move_module_optimized.py - GCF_028750275* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:02,083 - WARNING - target_move_module_optimized.py - GCF_035011325* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:02,167 - WARNING - target_move_module_optimized.py - GCF_035011585* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:02,272 - WARNING - target_move_module_optimized.py - GCF_035012925* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:02,276 - WARNING - target_move_module_optimized.py - GCF_035012945* not found! Are you in the folder with the assemblies? Please double-check!
+2026-08-21 14:36:02,588 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 14:36:02,651 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 14:36:02,737 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 14:36:02,782 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 14:36:02,859 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 14:36:02,900 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 14:36:02,962 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 14:36:02,962 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 14:36:03,009 - WARNING - target_move_module_optimized.py - assm_accs.xci-narrow.txt is not a fasta file. Skipping.
+2026-08-21 14:37:16,498 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 14:37:16,532 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 14:37:16,549 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 14:37:16,571 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 14:37:16,620 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 14:37:16,636 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 14:37:16,669 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 14:37:16,685 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 14:37:16,723 - WARNING - target_move_module_optimized.py - assm_accs.xci-narrow.txt is not a fasta file. Skipping.
+2026-08-21 14:42:12,348 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 14:42:12,379 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 14:42:12,395 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 14:42:12,415 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 14:42:12,460 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 14:42:12,475 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 14:42:12,505 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 14:42:12,520 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 14:42:12,555 - WARNING - target_move_module_optimized.py - assm_accs.xci-narrow.txt is not a fasta file. Skipping.
+2026-08-21 14:49:35,875 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 14:49:35,913 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 14:49:35,930 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 14:49:35,951 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 14:49:36,004 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 14:49:36,021 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 14:49:36,052 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 14:49:36,068 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 14:57:09,688 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 14:57:09,759 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 14:57:09,794 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 14:57:09,834 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 14:57:09,932 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 14:57:09,972 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 14:57:10,052 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 14:57:10,069 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 14:57:10,154 - WARNING - target_move_module_optimized.py - old is not a fasta file. Skipping.
+2026-08-21 15:10:20,153 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 15:10:20,218 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 15:10:20,267 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 15:10:20,310 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 15:10:20,415 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 15:10:20,467 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 15:10:20,551 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 15:10:20,573 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 15:10:20,656 - WARNING - target_move_module_optimized.py - old is not a fasta file. Skipping.
+2026-08-21 15:16:22,925 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 15:16:22,991 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 15:16:23,035 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 15:16:23,080 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 15:16:23,195 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 15:16:23,236 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 15:16:23,325 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 15:16:23,347 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 15:16:23,439 - WARNING - target_move_module_optimized.py - old is not a fasta file. Skipping.
+2026-08-21 15:22:27,713 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 15:22:27,782 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 15:22:27,823 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 15:22:27,868 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 15:22:27,970 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 15:22:28,026 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 15:22:28,111 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 15:22:28,128 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 15:22:28,212 - WARNING - target_move_module_optimized.py - old is not a fasta file. Skipping.
+2026-08-21 15:25:35,237 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 15:25:35,299 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 15:25:35,347 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 15:25:35,388 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 15:25:35,487 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 15:25:35,538 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 15:25:35,615 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 15:25:35,630 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 15:25:35,712 - WARNING - target_move_module_optimized.py - old is not a fasta file. Skipping.
+2026-08-21 15:29:48,151 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 15:29:48,217 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 15:29:48,266 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 15:29:48,309 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 15:29:48,417 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 15:29:48,471 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 15:29:48,557 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 15:29:48,573 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 15:29:48,658 - WARNING - target_move_module_optimized.py - old is not a fasta file. Skipping.
+2026-08-21 15:33:58,848 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 15:33:58,916 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 15:33:58,967 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 15:33:59,011 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 15:33:59,123 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 15:33:59,178 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 15:33:59,267 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 15:33:59,290 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 15:33:59,380 - WARNING - target_move_module_optimized.py - old is not a fasta file. Skipping.
+2026-08-21 15:37:34,238 - WARNING - target_move_module_optimized.py - commands.sh~ is not a fasta file. Skipping.
+2026-08-21 15:37:34,305 - WARNING - target_move_module_optimized.py - genome_assemblies.zip is not a fasta file. Skipping.
+2026-08-21 15:37:34,356 - WARNING - target_move_module_optimized.py - assm_accs.txt~ is not a fasta file. Skipping.
+2026-08-21 15:37:34,400 - WARNING - target_move_module_optimized.py - application.log is not a fasta file. Skipping.
+2026-08-21 15:37:34,511 - WARNING - target_move_module_optimized.py - commands.sh is not a fasta file. Skipping.
+2026-08-21 15:37:34,566 - WARNING - target_move_module_optimized.py - assm_accs.txt is not a fasta file. Skipping.
+2026-08-21 15:37:34,655 - WARNING - target_move_module_optimized.py - datasets is not a fasta file. Skipping.
+2026-08-21 15:37:34,671 - WARNING - target_move_module_optimized.py - genomes.txt is not a fasta file. Skipping.
+2026-08-21 15:37:34,759 - WARNING - target_move_module_optimized.py - old is not a fasta file. Skipping.

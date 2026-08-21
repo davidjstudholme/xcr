@@ -1,13 +1,24 @@
-rm GCF_040194615.1_ASM4019461v1_genomic.fna
-rm GCA_035027605.1_ASM3502760v1_genomic.fna  GCA_035027605.2_ASM3502760v2_genomic.fna
-rm GCA_035059585.1_ASM3505958v1_genomic.fna
-rm GCA_035027565.1_ASM3502756v1_genomic.fna  GCA_035027565.2_ASM3502756v2_genomic.fna
-rm GCA_035025885.1_ASM3502588v1_genomic.fna 
-rm GCA_035025505.1_ASM3502550v1_genomic.fna  GCA_035025505.2_ASM3502550v2_genomic.fna
-rm GCA_035059395.1_ASM3505939v1_genomic.fna
-rm GCF_020813015.1_ASM2081301v1_genomic.fna
-rm GCF_040194535.1_ASM4019453v1_genomic.fna
+### Download NCBI's datasets utility:
+curl -o datasets 'https://ftp.ncbi.nlm.nih.gov/pub/datasets/command-line/LATEST/linux-amd64/datasets'
+chmod u+x datasets
+
+### Use NCBI's datasets utility to download the genome sequences
+rm *.fna
+rm -fr genome_assemblies.zip
+./datasets download genome accession --inputfile assm_accs.txt --include genome --filename genome_assemblies.zip
+
+### Unzip them and make symlinks in curren directory
+rm -fr ncbi_dataset/
+unzip genome_assemblies.zip
+mv  ncbi_dataset/data/GCA_*/GCA_*.fna ncbi_dataset/data/GCF_*/GCF_*.fna .
+rm README.md md5sum.txt
 
 
-rm GCF_020813315.1_ASM2081331v1_genomic.fna GCF_020813315.2_ASM2081331v2_genomic.fna GCF_040194835.1_ASM4019483v1_genomic.fna
+
+
+
+
+
+
+
 

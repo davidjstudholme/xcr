@@ -4,6 +4,11 @@ export PATH="$PATH:$(pwd)/fur/bin"
 ### Xcr
 /data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes -f /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr -q n -l /data/djs217/PROJECTS/49_Xcr/06_dipper2/xcr_list.txt
 
+rm -fr out.xcr/ ;  /data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes -f /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcr -q n -l /data/djs217/PROJECTS/49_Xcr/06_dipper2/xcr_list.txt
+
+
+
+
 ### Xcc conventional PCR
 /data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/49_Xcr/06_dipper2/genomes -f /data/djs217/PROJECTS/49_Xcr/06_dipper2/out.xcc -q n -l /data/djs217/PROJECTS/49_Xcr/06_dipper2/xcc_list.txt
 
