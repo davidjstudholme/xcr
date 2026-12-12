@@ -2,6 +2,8 @@
 
 Historical comparative genome records centred on XCR, with a broad *X. campestris* context. The historical directory label is not an independently verified pathovar assignment.
 
+Historical notes distinguish two groups labelled Xcr I and II. The [collection review and tree audit](docs/collection_context.md) separates those working labels from race assignments and accounts for all 687 tips.
+
 ## Project scope
 
 | Resource | Count |
